@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacto - Legacy of The World</title>
+   <link rel="stylesheet" href="css/contacto.css">
+   <link rel="icon" type="image/x-icon" href="Favicon/favicon.ico">
+    <link rel="icon" type="image/png" sizes="96x96" href="Favicon/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="192x192" href="Favicon/android-chrome-192x192.png">
+    <link rel="icon" type="image/png" sizes="512x512" href="Favicon/android-chrome-512x512.png">
+    <link rel="apple-touch-icon" href="Favicon/apple-touch-icon.png">
+    <link rel="stylesheet" href="css/menu.css">
+     <link rel="stylesheet" href="css/cabecera.css">
+</head>
+<body>
+
+              <header class="cabecera">
+          <img src="assets/Escudo-Batsuahyi.png" alt="Escudo de la familia Batsuahyi" class="cab-escudo">
+          <p class="cab-antetitulo">High School DxD</p>
+          <h1 class="cab-titulo"><a href="Pagina_web_propia.html">Legacy of The World</a></h1>
+          <p class="cab-lema">Hijo del Cielo y del Inframundo</p>
+          <div class="cab-divisor"></div>
+          <nav class="navbar">
+               <ul class="nav-links">
+                    <li class="nav-item">
+                         <a href="#" class="nav-link">Historia</a>
+                         <div class="dropdown-menu">
+                              <div class="dropdown-group-title">Antecedentes</div>
+                              <a href="antecedentes/Gran-Guerra.html" class="dropdown-item">La Gran Guerra</a>
+                              <a href="antecedentes/consecuencias.html" class="dropdown-item">Consecuencias</a>
+                         </div>
+                    </li>
+                    <li class="nav-item">
+                         <a href="#" class="nav-link">Los Mundos Sobrenaturales</a>
+                         <div class="dropdown-menu">
+                              <a href="mundos/Cielo.html" class="dropdown-item">Cielo</a>
+                              <a href="mundos/Inframundo.html" class="dropdown-item">Inframundo</a>
+                              <a href="mundos/Jerarquias.html" class="dropdown-item">Jerarquia</a>
+                              <a href="mundos/Administracion.html" class="dropdown-item">Organizacion politica</a>
+                         </div>
+                    </li>
+                    <li class="nav-item">
+                         <a href="#" class="nav-link">Familias</a>
+                         <div class="dropdown-menu">
+                              <a href="familias/Familia_Batsuahyi.html" class="dropdown-item-batsuahyi">Batsuahyi</a>
+                              <a href="familias/familia_Varenhart.html" class="dropdown-item-varenhart">Varenhart</a>
+                              <a href="familias/familia_Imarael.html" class="dropdown-item-imarael">Imarael</a>
+                              <a href="familias/familia_Lumenor.html" class="dropdown-item-lumenor">Lumenor</a>
+                              <a href="familias/Familia_Aurandale.html" class="dropdown-item-aurandale">Aurandale</a>
+                         </div>
+                    </li>
+                    <li class="nav-item">
+                         <a href="#" class="nav-link">Partes</a>
+                         <div class="dropdown-menu">
+                              <a href="Parts/Parte-I.html" class="dropdown-item-parte1">Parte I</a>
+                              <a href="Parts/parte-II.html" class="dropdown-item-parte2">Parte II</a>
+                              <a href="Parts/Parte II (Arco VII y VIII).html" class="dropdown-item-parte3">Parte II (Final)</a>
+                         </div>
+                    </li>
+               </ul>
+          </nav>
+     </header> 
+
+
+    <section class="portal-contacto">
+                  <header class="encabezado-invocacion"><h2>Contacto</h2><p>Env√≠anos tu mensaje</p></header>
+
+        <form action="https://api.web3forms.com/submit" method="POST" class="formulario">
+  <input type="hidden" name="access_key" value="d30923fe-3310-4d34-afa0-1f8067e3303f">
+            <div class="campo-runico">
+                <label for="nombre" class="etiqueta-runica">Nombre</label>
+                <input type="text" id="nombre" name="nombre" class="entrada-runica" required placeholder="Tu nombre en este reino...">
+            </div>
+
+            <div class="campo-runico">
+                <label for="nombre" class="etiqueta-runica">Apellido</label>
+                <input type="text" id="nombre" name="nombre" class="entrada-runica" required placeholder="Tu Apellido se recordará en las Tinieblas...">
+            </div>
+
+            <div class="campo-runico">
+                <label for="email" class="etiqueta-runica">Correo Electrónico</label>
+                <input type="email" id="email" name="email" class="entrada-runica" required placeholder="correo@dominio.com">
+            </div>
+
+                <div class="campo-runico">
+        <label for="faccion" class="etiqueta-runica">Afiliación de Facción / Clan</label>
+        <select id="faccion" name="faccion" class="entrada-runica" required>
+            <option value="" disabled selected>Elige tu linaje en este mundo...</option>
+            <option value="batsuahyi">Batsuahyi</option>
+            <option value="varenhart">Varenhart</option>
+            <option value="imarael">Imarael</option>
+            <option value="lumenor">Lumenor</option>
+            <option value="aurandale">Aurandale</option>
+            <option value="Demonio">Otra Facción, ¿Cuál Agregar o manifestar más adelante?</option>
+        </select>
+    </div>
+
+            <div class="campo-runico">
+                <label for="mensaje" class="etiqueta-runica">Manifiesta tu Testimonio</label>
+                <textarea id="mensaje" name="mensaje" class="entrada-runica" maxlength="800" required placeholder="Escribe tu mensaje aquí..."></textarea>
+            </div>
+
+            <div class="contenedor-botones">
+    <button type="reset" class="btnBorrar">Limpiar</button>
+    <button type="submit" class="btnEnviar">Enviar</button>
+</div>
+
+<div id="mensaje-estado" style="display: none; margin-top: 18px; padding: 12px; border-radius: 6px; text-align: center; font-weight: bold; font-size: 0.95rem;"></div>
+        </form>
+    </section>
+
+    <script src="java/java-form.js"></script>
+</body>
+</html>
