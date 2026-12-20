@@ -1,0 +1,823 @@
+* {
+    box-sizing: border-box;
+}
+
+html,
+body {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: rgb(16, 1, 31);
+    background-image: none;
+}
+
+/* colores que no he usado O que no usare (ALGUNOS)*/
+
+:root{
+            --fondo-blanco: #f5f0ffc0; 
+            --button-color-light: #f5f0ff; 
+            --button-color-main: #6200ea;   
+            --span-morado: #03009e;
+            --fondo-morado-trans: #3600b3bd;
+            --color-gold: gold;
+            --button-celeste: #89e7f3;
+            --button-celeste-dark: #4d9fe2;
+            --fondo-rojo-Transparente: #c90505a9;
+            --color-gold-dark: goldenrod;
+            }
+
+
+        @font-face {
+            font-family: "Cinzel";
+            src: url("./Cinzel-SemiBold.ttf") format("truetype");
+            font-weight: 400;
+            font-style: normal;
+        }
+
+        @font-face {
+            font-family: "Cormorant Garamond";
+            src: url("./CormorantGaramond-SemiBoldItalic.ttf") format("truetype");
+            font-weight: 400;
+            font-style: normal;
+        }
+
+    @font-face {
+        font-family: "Bodoni Moda";
+        src: url("./BodoniModa_9pt-SemiBoldItalic.ttf") format("truetype");
+        font-style: normal;
+        font-weight: 300;
+        
+    }
+
+    @font-face {
+        font-family: "Playfair Display";
+        src: url("./PlayfairDisplay-MediumItalic.ttf") format("truetype");
+        font-style: italic;
+        font-weight: 500;
+    }
+
+    @font-face {
+        font-family: "Cloister";
+        src: url("./CloisterBlack.ttf") format("truetype");
+        font-style: normal;
+        font-weight: 500;
+    }
+
+    @font-face {
+        font-family: "Old London";
+        src: url("./OldLondon.ttf") format("truetype");
+        font-style: normal;
+        font-weight: 700;
+    }
+
+    @font-face {
+        font-family: "Old Londona";
+        src: url("./Olondona.otf") format("truetype");
+        font-style: normal;
+        font-weight: 700;
+    }
+
+    .main-header {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 0.5rem;
+    padding: 1rem 2rem;
+    width: 100%;
+    box-sizing: border-box;
+    border-radius: 5px;
+
+    }
+
+    .bloque-logo {
+        display: flex;
+        align-items: center;
+        white-space: nowrap;
+    }
+
+
+    .logo-img {
+        width: 200px;       
+        height: 90px;      
+        object-fit: contain;
+        display: inline-block;
+        animation: moverDerechaInfinita 3s linear infinite;
+    }
+
+    /* */
+    
+.cielo {
+    color: var(--button-color-light);
+}
+
+.infra {
+    color: var(--span-morado);
+}
+
+
+    h1 {    
+            font-family: "Old London", serif;
+            font-weight: 500;
+            text-align: center;
+            font-size: 4rem;
+        }   
+
+
+    h2  { 
+            font-family: "Old London", serif;
+            font-weight: 500;
+            text-align: center;
+            margin: auto;
+            max-height:700px;
+            max-width: 700px;
+            font-size: 2.5rem;
+        }
+
+        
+    h3  { 
+            font-family: "Cinzel", serif;
+            font-weight: 500;
+            text-align: center;
+            max-height: 700px;
+            max-width: 1500px;
+            font-size: 1.2rem;
+            font-style: oblique;
+        }
+
+        /*Desde la linea 149 Hasta la 387... ES TOOOODA LA BARRA DEL MENUS. Recomendacion: Jueguen con eso en otro HTML 🖕, para quitarse el aburrimiento y sufran njd */
+
+
+            /* MENU */
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+            
+
+
+
+
+
+
+
+
+            
+
+
+
+
+
+
+
+            
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* */
+
+.contenedores-parrafos {
+    max-width: 1200px;
+    margin: 50px auto 0; 
+    padding: 20px 30px;
+    border-radius: 10px;
+    background-color: rgba(214, 212, 212, 0.884);
+    margin-bottom: 5%;
+}
+
+
+.contenedor-infra {
+    max-width: 1200px;
+    margin: 50px auto 0; 
+    padding: 20px 30px;
+    border-radius: 10px;
+    background-color: var(--fondo-rojo-Transparente);
+}
+
+
+.contenedor-cielo {
+    max-width: 1200px;
+    margin: 50px auto 0; 
+    padding: 20px 30px;
+    border-radius: 10px;
+    background-color: #89e7f3c2;
+}
+
+/* Me dio santisima Hueva dejar una sola CLase para el contenido. Asi que... Vean ustedes la pendejez que hice 🤌*/
+
+.parrafos  {
+    font-family: "Cormorant Garamond";
+    font-size: 1.3rem;
+    margin: 10px;
+    flex: 1;
+    padding: 2px;
+    color: var(--button-color-main);
+}
+
+.parrafo-infra {
+    font-family: "Cormorant Garamond";
+    font-size: 1.3rem;
+    margin: 10px;
+    flex: 1;
+    padding: 2px;
+    font-weight: bold;
+}
+
+.parrafo-cielo {
+    font-family: "Cormorant Garamond";
+    font-size: 1.3rem;
+    margin: 10px;
+    flex: 1;
+    padding: 2px;
+    color: var(--button-color-main);
+}
+
+
+/* */
+
+.tabla-clanes {
+    width: 95%;
+    max-width: 1400px;
+    margin: 60px auto;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-bottom: 8%;
+}
+
+
+.tarjeta-principal {
+    width: 60%;
+    min-height: 120px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background: rgba(245, 245, 245, 0.788);
+    border: 2px solid var(--color-gold-dark);
+    border-radius: 15px;
+    padding: 20px;
+    color: black;
+    box-sizing: border-box;
+    text-align: center;
+    position: relative;
+    z-index: 2;
+}
+
+
+.conexiones {
+    position: relative;
+    width: 100%;
+    height: 40px; 
+}
+
+.conexiones::before {
+    visibility: hidden;
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 50%;
+    width: 2px;
+    height: 20px;
+    background: var(--color-gold);
+    transform: translateX(-50%);
+}
+
+
+.conexiones::after {
+    visibility: hidden;
+    content: '';
+    position: absolute;
+    top: 20px;
+    left: 12.5%; 
+    right: 12.5%;
+    height: 2px;
+    background: var(--color-gold);
+}
+
+.clanes-grid {
+    visibility: hidden;
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    position: relative;
+}
+
+
+.tarjeta-clan {
+    width: 100%;
+    min-height: 190px;
+    display: flex;
+    flex-direction: column;
+    background: white;
+    border: 2px solid var(--color-gold);
+    border-radius: 15px;
+    padding: 20px;
+    color: black;
+    box-sizing: border-box;
+    position: relative;
+}
+
+
+.tarjeta-clan::before {
+    content: '';
+    position: absolute;
+    top: -20px;
+    left: 50%;
+    width: 2px;
+    height: 20px;
+    background: var(--color-gold);
+    transform: translateX(-50%);
+}
+
+/* Unico cambio de tarjeta de la linea de HTML: 156 hasta 170 (</article>)*/
+.tarjeta-bat {
+    width: 100%;
+    min-height: 190px;
+    display: flex;
+    flex-direction: column;
+    background: var(--fondo-morado-trans);
+    border: 2px solid var(--fondo-morado-trans);
+    border-radius: 15px;
+    padding: 20px;
+    color: white;
+    box-sizing: border-box;
+    position: relative;
+}
+
+.tarjeta-bat::before {
+    content: '';
+    position: absolute;
+    top: -20px;
+    left: 50%;
+    width: 2px;
+    height: 20px;
+    background: var(--button-color-main);
+    transform: translateX(-50%);
+}
+
+.texto-bat {
+    display: block; 
+    margin: 0 0 10px 0;
+    font-size: 0.9rem;
+    line-height: 1.5;
+    color: white;
+}
+
+/* ↑ LA FLECHA INDICADORA ES PORQUE AHI TERMINA! */
+
+.texto-clan {
+    display: block; 
+    margin: 0 0 10px 0;
+    font-size: 0.9rem;
+    line-height: 1.5;
+    color: black;
+}
+
+.tarjeta-clan h3 {
+    margin-top: 0;
+    font-size: 1.1rem;
+    border-bottom: 1px solid rgba(212, 175, 55, 0.3);
+    padding-bottom: 8px;
+    margin-bottom: 12px;
+}
+
+
+/* cambie el nombre de las tarjetas para no liarme (pdst: ME ESTOY LIANDO PARDA PTM)*/
+
+/* CSS DE LA TABLA DE INFRA: LINEA 179 HASTA 257*/
+
+.tabla-infra {
+    width: 95%;
+    max-width: 1400px;
+    margin: 60px auto;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-bottom: 8%;
+}
+
+
+.tarjeta-infra {
+    width: 60%;
+    min-height: 120px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background: var(--fondo-rojo-Transparente);
+    border: 2px solid var(--fondo-rojo-Transparente);
+    border-radius: 15px;
+    padding: 20px;
+    color: white;
+    box-sizing: border-box;
+    text-align: center;
+    position: relative;
+    z-index: 2;
+}
+
+
+.conexion-infra {
+    position: relative;
+    width: 100%;
+    height: 40px; 
+}
+
+.conexion-infra::before {
+    visibility: hidden;
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 50%;
+    width: 2px;
+    height: 20px;
+    background: var(--fondo-rojo-Transparente);
+    transform: translateX(-50%);
+}
+
+
+.conexion-infra::after {
+    visibility: hidden;
+    content: '';
+    position: absolute;
+    top: 20px;
+    left: 12.5%; 
+    right: 12.5%;
+    height: 2px;
+    background: var(--fondo-rojo-Transparente);
+}
+
+.grid-infra {
+    visibility: hidden;
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    position: relative;
+}
+
+
+.contenedores-infra {
+    width: 100%;
+    min-height: 190px;
+    display: flex;
+    flex-direction: column;
+    background: var(--fondo-morado-trans);
+    border: 2px solid var(--span-morado);
+    border-radius: 15px;
+    padding: 20px;
+    color: whitesmoke;
+    box-sizing: border-box;
+    position: relative;
+}
+
+
+.contenedores-infra::before {
+    content: '';
+    position: absolute;
+    top: -20px;
+    left: 50%;
+    width: 2px;
+    height: 20px;
+    background: var(--span-morado);
+    transform: translateX(-50%);
+}
+
+.texto-infra {
+    display: block; 
+    margin: 0 0 10px 0;
+    font-size: 0.9rem;
+    line-height: 1.5;
+    color:white;
+}
+
+.tarjeta-clan h3 {
+    margin-top: 0;
+    font-size: 1.1rem;
+    border-bottom: 1px solid rgba(212, 175, 55, 0.3);
+    padding-bottom: 8px;
+    margin-bottom: 12px;
+}
+
+
+/*CSS DE LA LINEA 259 HASTA LA 361*/
+
+
+.tabla-comparativa {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    margin: 30px 0;
+}
+
+.tabla-comparativa  table {
+    width: 90%;
+    max-width: 1200px;
+    border-spacing: 0;
+    border: 2px solid var(--color-gold);
+    border-radius: 18px;
+    overflow: hidden;
+    background: rgba(15, 15, 25, 0.92);
+    color: #F5F5F5;
+}
+
+.tabla-comparativa  th {
+    background: rgba(212, 175, 55, 0.18);
+    color: var(--button-celeste);
+    font-size: 17px;
+    padding: 1.8rem;
+    text-align: center;
+    border-bottom: 2px solid var(--fondo-morado-trans);
+}
+
+.tabla-comparativa  td {
+    padding: 1.5rem;
+    text-align: center;
+    border-bottom: 2px dashed rgba(95, 9, 235, 0.555);
+    line-height: 1.5;
+}
+
+.tabla-comparativa  tr:last-child td {
+    border-bottom: none;
+}
+
+.tabla-comparativa  .clan {
+    color: var(--color-gold);
+    font-weight: bold;
+    font-size: 1.4rem;
+}
+
+
+/*CSS OLIMPO (SIENTO QUE MI MENTE HACE SIXSEVEN): LINEA 365 HASTA 443*/
+
+.tabla-olimpo{
+    width: 95%;
+    max-width: 1400px;
+    margin: 60px auto;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-bottom: 8%;
+}
+
+
+.tarjeta-olimpo {
+    width: 60%;
+    min-height: 120px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background: rgba(245, 245, 245, 0.788);
+    border: 2px solid var(--color-gold-dark);
+    border-radius: 15px;
+    padding: 20px;
+    color: black;
+    box-sizing: border-box;
+    text-align: center;
+    position: relative;
+    z-index: 2;
+}
+
+
+.linea-bottom {
+    visibility: hidden;
+    position: relative;
+    width: 100%;
+    height: 40px; 
+}
+
+.linea-bottom::before {
+    visibility: hidden;
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 50%;
+    width: 2px;
+    height: 20px;
+    background: var(--color-gold);
+    transform: translateX(-50%);
+}
+
+
+.linea-bottom::after {
+    content: '';
+    position: absolute;
+    top: 20px;
+    left: 12.5%; 
+    right: 12.5%;
+    height: 2px;
+    background: var(--color-gold);
+}
+
+.olimpo-grid {
+    visibility: hidden;
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    position: relative;
+}
+
+/* Pondre este comentario: ¿Ustedes piensan que de verdad los Dioses Griegos fueron unos Incestuosos? Pregunta seria*/
+
+.tarjetas-olimpus {
+    width: 100%;
+    min-height: 190px;
+    display: flex;
+    flex-direction: column;
+    background: white;
+    border: 2px solid var(--color-gold);
+    border-radius: 15px;
+    padding: 20px;
+    color: black;
+    box-sizing: border-box;
+    position: relative;
+}
+
+
+.tarjetas-olimpus::before {
+    content: '';
+    position: absolute;
+    top: -20px;
+    left: 50%;
+    width: 2px;
+    height: 20px;
+    background: var(--color-gold);
+    transform: translateX(-50%);
+}
+
+.contenido-olimpus {
+    display: block; 
+    margin: 0 0 10px 0;
+    font-size: 0.9rem;
+    line-height: 1.5;
+    color:black;
+}
+
+.contenido-olimpus h3 {
+    margin-top: 0;
+    font-size: 1.1rem;
+    border-bottom: 1px solid rgba(212, 175, 55, 0.3);
+    padding-bottom: 8px;
+    margin-bottom: 12px;
+}
+
+
+/*CSS NORDICO (SIENTO QUE MI MENTE HACE SIXSEVEN, Y AHORA ME CREO SER... TUNTUN SAHUR!!!!!!!!!!! (Ayuda)): LINEA 448 HASTA 526*/
+
+.tabla-nord {
+    width: 95%;
+    max-width: 1400px;
+    margin: 60px auto;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-bottom: 8%;
+}
+
+
+.tarjeta-nord {
+    width: 60%;
+    min-height: 120px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background: rgba(245, 245, 245, 0.788);
+    border: 2px solid var(--color-gold-dark);
+    border-radius: 15px;
+    padding: 20px;
+    color: black;
+    box-sizing: border-box;
+    text-align: center;
+    position: relative;
+    z-index: 2;
+}
+
+
+.conex-nord {
+    position: relative;
+    width: 100%;
+    height: 40px; 
+}
+
+.conex-nord::before {
+    visibility: hidden;
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 50%;
+    width: 2px;
+    height: 20px;
+    background: var(--color-gold);
+    transform: translateX(-50%);
+}
+
+
+.conex-nord::after {
+    visibility: hidden;
+    content: '';
+    position: absolute;
+    top: 20px;
+    left: 12.5%; 
+    right: 12.5%;
+    height: 2px;
+    background: var(--color-gold);
+}
+
+.grid-nord {
+    visibility: hidden;
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    position: relative;
+}
+
+
+.contenedor-nordicos {
+    width: 100%;
+    min-height: 190px;
+    display: flex;
+    flex-direction: column;
+    background: white;
+    border: 2px solid var(--color-gold);
+    border-radius: 15px;
+    padding: 20px;
+    color: black;
+    box-sizing: border-box;
+    position: relative;
+}
+
+
+.contenedor-nordicos::before {
+    content: '';
+    position: absolute;
+    top: -20px;
+    left: 50%;
+    width: 2px;
+    height: 20px;
+    background: var(--color-gold);
+    transform: translateX(-50%);
+}
+
+.texto-clan {
+    display: block; 
+    margin: 0 0 10px 0;
+    font-size: 0.9rem;
+    line-height: 1.5;
+    color: black;
+}
+
+.contenedor-nordicos h3 {
+    margin-top: 0;
+    font-size: 1.1rem;
+    border-bottom: 1px solid rgba(212, 175, 55, 0.3);
+    padding-bottom: 8px;
+    margin-bottom: 12px;
+}

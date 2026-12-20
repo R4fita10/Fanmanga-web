@@ -1,0 +1,165 @@
+/* EXCLUSIVO DE LAS PÁGINAS DE FAMILIAS
+   Cabecera "El Híbrido": Cielo (izquierda) + Inframundo (derecha)
+   Todo va con "header.cabecera" para que sea igual en todas las páginas,
+   aunque cada una tenga su propio CSS. */
+
+@font-face { font-family: "Cinzel"; src: url("./Cinzel-SemiBold.ttf") format("truetype"); }
+@font-face { font-family: "Cormorant Garamond"; src: url("./CormorantGaramond-SemiBoldItalic.ttf") format("truetype"); }
+@font-face { font-family: "Old London"; src: url("./OldLondon.ttf") format("truetype"); }
+@font-face { font-family: "Old Londona"; src: url("./Olondona.otf") format("truetype"); }
+
+body { margin: 0; padding-top: 0; }
+
+header.cabecera {
+    position: relative;
+    z-index: 20;
+    margin: 0;
+    padding: 28px 16px 0;
+    text-align: center;
+    line-height: 1.5;
+    background:
+        radial-gradient(ellipse at 0% 0%, rgba(137, 231, 243, 0.28), transparent 55%),
+        radial-gradient(ellipse at 100% 0%, rgba(243, 37, 75, 0.30), transparent 55%),
+        rgb(16, 1, 31);
+}
+header.cabecera * { box-sizing: border-box; }
+header.cabecera,
+header.cabecera .nav-links,
+header.cabecera .nav-item,
+header.cabecera .dropdown-menu { color: #fff; font-family: "Cormorant Garamond", serif; }
+
+header.cabecera .cab-escudo {
+    display: block;
+    width: 120px;
+    height: 120px;
+    margin: 0 auto;
+    object-fit: contain;
+    filter: drop-shadow(-8px 0 14px rgba(137, 231, 243, 0.7))
+            drop-shadow(8px 0 14px rgba(243, 37, 75, 0.7));
+    animation: latido 4s ease-in-out infinite;
+}
+
+@keyframes latido {
+    50% { transform: scale(1.06); }
+}
+
+header.cabecera .cab-antetitulo {
+    margin: 10px 0 0;
+    padding: 0;
+    color: gold;
+    font: 400 0.85rem/1.5 "Cinzel", serif;
+    letter-spacing: 0.35em;
+    text-transform: uppercase;
+}
+
+header.cabecera .cab-titulo {
+    margin: 0;
+    padding: 0;
+    font-family: "Old London", serif !important;
+    font-size: clamp(2.4rem, 7vw, 4.8rem);
+    font-weight: 500;
+    font-style: normal;
+    letter-spacing: normal;
+    line-height: 1.25;
+    text-align: center;
+    text-transform: none;
+}
+
+header.cabecera .cab-titulo a {
+    text-decoration: none;
+    background: linear-gradient(90deg, #89e7f3, #ffffff 40%, gold 52%, #f3254b);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+}
+
+header.cabecera .cab-lema {
+    margin: 0 0 18px;
+    padding: 0;
+    color: #cbd5e1;
+    font: italic 400 1.2rem/1.5 "Cormorant Garamond", serif;
+}
+
+/* Línea divisoria con un rombo dorado */
+header.cabecera .cab-divisor {
+    position: relative;
+    height: 2px;
+    max-width: 900px;
+    margin: 0 auto;
+    background: linear-gradient(90deg, transparent, #89e7f3, gold, #f3254b, transparent);
+}
+
+header.cabecera .cab-divisor::after {
+    content: "";
+    position: absolute;
+    top: -5px;
+    left: calc(50% - 6px);
+    width: 12px;
+    height: 12px;
+    background: gold;
+    transform: rotate(45deg);
+}
+
+/* Menú */
+header.cabecera .navbar {
+    display: flex;
+    justify-content: center;
+    margin: 0;
+    padding: 0 20px;
+    background: transparent;
+}
+
+header.cabecera .nav-links {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+header.cabecera .nav-item {
+    flex: 0 0 auto;
+    width: auto;
+    margin: 0;
+    padding: 0;
+    font-size: 1rem;
+    list-style: none;
+}
+
+header.cabecera .nav-link {
+    width: auto;
+    padding: 15px 20px;
+    color: rgba(255, 255, 255, 0.952);
+    font: 400 1.5rem/1.5 "Old londona";
+}
+
+header.cabecera .dropdown-menu {
+    margin: 0;
+    padding: 8px 0;
+    border: 1px solid rgba(0, 0, 0, 0.175);
+    background: #fff;
+    font-size: 1rem;
+    line-height: 1.5;
+    text-align: left;
+}
+
+header.cabecera .dropdown-group-title {
+    font: bold 0.75rem/1.5 system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", "Noto Sans", "Liberation Sans", Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+}
+
+header.cabecera .nav-link:hover { color: #007bff; }
+
+/* Para que el menú también se abra al tocar o con el teclado */
+header.cabecera .nav-item:hover .dropdown-menu,
+header.cabecera .nav-item:focus-within .dropdown-menu {
+    display: block;
+}
+
+/* Tablet: igual que en la portada */
+@media (min-width: 480px) and (max-width: 768px) {
+    header.cabecera .navbar { flex-direction: column; align-items: center; padding: 10px; }
+    header.cabecera .nav-links { flex-direction: row; width: 100%; }
+    header.cabecera .nav-item { flex: 0 1 auto; width: 100%; text-align: center; }
+    header.cabecera .nav-link { width: 100%; padding: 10px; }
+}

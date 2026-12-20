@@ -1,0 +1,520 @@
+* {
+    box-sizing: border-box;
+}
+
+html,
+body {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: rgb(16, 1, 31);
+    background-image: none;
+}
+
+:root{
+            --color-menu: #2ED5FF;
+            --color-menu-Transparente: #2ed5ff83;
+            --color-historia: #40FF00;
+            --button-color-light: #f5f0ff; /* Púrpura muy claro para el fondo */
+            --button-color-main: #6200ea;  /* Púrpura principal vibrante */
+            --button-color-dark: #3700b3;  /* Púrpura más oscuro para texto y detalles */
+            --button-morado: #03009e;  /* Púrpura más oscuro para texto y detalles */
+            --fondo-morado-trans: #3600b3bd;
+            --button-color-gold: gold;
+            --button-color-carmesi: #f3254b;
+            --button-carmesi-dark: #c90536;
+            --button-black: #020202; /* Púrpura muy claro para el fondo */
+            --button-celeste: #89e7f3;
+            --button-celeste-dark: #4d9fe2;
+            --button-bosque: #5bd35f;
+            --fondo-rojo-Transparente: #c90505a9;
+            --button-bosque-dark: #145214;
+            --button-bosque-nav: #0B3D2E;
+            --button-radius-bos:#50c878;
+            --button-plata: #e6e6e6;
+            --button-dark-plata:#8a8a8a;
+            --button-plata-trans: #e6e6e6cc;
+            --button-color-esq:#E3F6F5;
+            --button-color-dxd:#7A0C14;
+            --button-dxd-dark:#15151C;
+            --button-trans-dark:#1a1c20c4;
+            --principal-color: forestgreen;
+            --texto-Principal: goldenrod;
+            --button-radius: 12px;         /* Bordes redondeados */
+            --angle-size: 24px;            /* Tamaño de las esquinas diagonales */
+            }
+
+
+        @font-face {
+            font-family: "Cinzel";
+            src: url("./Cinzel-SemiBold.ttf") format("truetype");
+            font-weight: 400;
+            font-style: normal;
+        }
+
+        @font-face {
+            font-family: "Cormorant Garamond";
+            src: url("./CormorantGaramond-SemiBoldItalic.ttf") format("truetype");
+            font-weight: 400;
+            font-style: normal;
+        }
+
+    @font-face {
+        font-family: "Bodoni Moda";
+        src: url("./BodoniModa_9pt-SemiBoldItalic.ttf") format("truetype");
+        font-style: normal;
+        font-weight: 300;
+        
+    }
+
+    @font-face {
+        font-family: "Playfair Display";
+        src: url("./PlayfairDisplay-MediumItalic.ttf") format("truetype");
+        font-style: italic;
+        font-weight: 500;
+    }
+
+    @font-face {
+        font-family: "Cloister";
+        src: url("./CloisterBlack.ttf") format("truetype");
+        font-style: normal;
+        font-weight: 500;
+    }
+
+    @font-face {
+        font-family: "Old London";
+        src: url("./OldLondon.ttf") format("truetype");
+        font-style: normal;
+        font-weight: 700;
+    }
+
+    @font-face {
+        font-family: "Old Londona";
+        src: url("./Olondona.otf") format("truetype");
+        font-style: normal;
+        font-weight: 700;
+    }
+
+    .main-header {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 0.5rem;
+    padding: 1rem 2rem;
+    width: 100%;
+    box-sizing: border-box;
+    border-radius: 5px;
+    border: 1px solid rgba(218, 165, 32, 0.651);
+    box-shadow: 1px 1px 5px 9px rgba(218, 165, 32, 0.5);
+    }
+
+    .bloque-logo {
+        display: flex;
+        align-items: center;
+        white-space: nowrap;
+    }
+
+
+    .logo-img {
+        width: 200px;       /* Ancho del logo */
+        height: 90px;      /* Alto del logo */
+        object-fit: contain; /* Mantiene la proporción de la imagen sin deformarla */
+        display: inline-block;
+        animation: moverDerechaInfinita 3s linear infinite;
+    }
+
+    h1 {    
+            font-family: "Old London", serif;
+            font-weight: 500;
+            text-align: center;
+            font-size: 4rem;
+            color: var(--texto-Principal);
+        }   
+
+
+    h2  { 
+            font-family: "Old London", serif;
+            font-weight: 500;
+            text-align: center;
+            margin: auto;
+            max-height:700px;
+            max-width: 700px;
+            font-size: 2.5rem;
+            background-color: rgb(214, 212, 212);
+        }
+        
+        h3    { 
+            font-family: "Old Londona", serif;
+            font-weight: 500;
+            text-align: center;
+            max-height: 700px;
+            max-width: 1500px;
+            font-size: 2rem;
+            padding-top: 10px;
+            font-style: oblique;
+            background-color: rgb(214, 212, 212);
+        }
+
+
+
+            /* Lista del menú principal */
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+            
+
+
+
+
+
+
+
+
+            /* Menú Desplegable */
+
+
+
+
+            /* Simulación de optgroup (Categorías) */
+
+
+            /* Enlaces dentro del desplegable */
+
+
+
+
+
+
+
+
+            /* Enlaces dentro del desplegable cambios */
+
+
+
+
+
+
+
+
+
+.contenedor-de-texto {
+    max-width: 1400px;
+    margin: 30px auto 0;
+    padding: 20px 30px;
+    border-radius: 12px;
+    background-color: rgb(214, 212, 212);
+    border: 1px solid rgba(16, 1, 31);
+    opacity: 0;
+    transform: translateY(50px);
+    transition: opacity 0.8s ease, transform 0.8s ease;
+}
+
+
+.contenedor-de-texto.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+
+.parrafos {
+    font-family: "Cormorant Garamond";
+    font-size: 1.3rem;
+    margin: 10px;
+    flex: 1;
+    padding: 2px;
+}
+
+.titulo-capitulo {
+    text-align: center;
+    font-family: "Old London", serif;
+    font-weight: 500;
+}
+
+.contenedor-tarjetas {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    width: 100%;
+    margin-top: 40px;
+    border: 1px solid rgba(16, 1, 31, 0.4);
+    border-radius: 8px;
+    overflow: visible;
+    background-color: rgba(230, 228, 228, 0.8);
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.04);
+}
+
+.tarjeta-seccion {
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+/* Línea divisoria entre VI y VII */
+.tarjeta-seccion:first-child {
+    border-right: 1px solid rgba(16, 1, 31, 0.4);
+}
+
+.tarjeta-seccion {
+    border-top: none;
+    border-bottom: none;
+    border-left: none;
+}
+
+.subRayado {
+    background-color: rgb(214, 212, 212);
+}    
+
+
+/* TEXTO ENCIMA DE LA IMAGEN */
+/* Capa oscura superpuesta para que el texto resalte */
+.texto-encima {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    /* Centrar el contenido */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    /* Fondo degradado oscuro para dar atmósfera dramática */
+    /* Estilos del texto */
+    color: #ffffff;
+    padding: 1.5rem;
+    box-sizing: border-box;
+}
+
+.texto-encima h2 {
+    font-family: "Cinzel", serif;
+    font-size: 2.2rem;
+    margin: 0;
+    text-shadow: 0 3px 10px rgba(0, 0, 0, 1), 0 0 15px rgba(229, 184, 66, 0.3);
+    color: goldenrod;
+    
+}
+
+.texto-encima p {
+    font-family: "Bodoni Moda", serif;
+    font-size: 1rem;
+    margin: 0;
+    color: whitesmoke;
+    text-shadow: 0 2px 8px rgba(0, 0, 0, 1);
+}
+
+/* CONTENEDOR DE IMAGEN CENTRAL DE LA PAGINA */
+
+    .contenedor-imagen-central {
+    position: relative;
+    width: 90%;
+    height: 850px;
+    max-width: 1000px;
+    margin: 2rem auto;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 8px 25px rgba(235, 232, 232, 0.7);
+    border: 1px solid rgba(235, 180, 40, 0.438);
+    /* Animación de entrada y salida por scroll */
+    animation: desvanecerAlHacerScroll linear both;
+    animation-timeline: view();
+    animation-range: entry 0% cover 60%, cover 60% exit 100%; 
+    /*  AGREGAR ESTO (arriesgandome)  */
+    background-color: #12131c; /* Un color sólido que servirá de base detrás de tu PNG transparente */
+    /* La imagen PROBANDO SI SE VE */
+    background-image: url(../assets/Final.png);
+    background-size: cover;        /* Asegúrate de añadir esto también si quieres que cubra todo */
+    background-position: center;   /* Y esto para centrarla */
+}
+
+
+/*BOTON PARA LA MUSICA */
+
+.boton-musica {
+    padding-top: 50px;
+}
+
+
+#boton-musica {
+    display: block;
+    width: fit-content;
+    margin: 1rem 0 1rem auto;
+    padding: 10px 10px;
+    background-color: goldenrod;
+    color: white;
+    text-decoration: none;
+    font-size: 18px;
+    font-weight: bold;
+    border-radius: 10px;
+    border: 0;
+    cursor: pointer;
+     /* Efecto 3D */
+    box-shadow: 0 6px 0 rgb(141, 108, 25);
+    transition: 0.1s;
+}
+
+/* Al pasar el ratón */
+     #boton-musica:hover {
+     background: var(--button-color-dark);
+     box-shadow: 0 8px 0 var(--button-morado);
+     transform: translateY(-2px);
+     }
+
+     /* Al hacer clic */
+     #boton-musica:active {
+     transform: translateY(5px);
+     box-shadow: 0 1px 0 #217dbb;
+     }
+
+
+
+@keyframes desvanecerAlHacerScroll {
+    0% {
+        opacity: 0;
+        transform: translateY(80px);
+    }
+    30% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+    70% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+    100% {
+        opacity: 0;
+        transform: translateY(-80px); /* Se desvanece y sube al seguir haciendo scroll */
+    }
+}
+
+
+/* @Media para pantallas de moviles y tablets
+/* Media query para pantallas de teléfonos y tablets (hasta de 1024) */
+        @media (min-width: 480px) and (max-width: 768px) {
+
+        /* 1. Ajuste del contenedor de la navegación */
+
+
+        /* 2. Ajuste del logo y texto */
+        .bloque-logo {
+        flex-direction: column; /* Coloca imagen y texto uno debajo del otro si no caben */
+        justify-content: center;
+        margin-bottom: 10px;
+        white-space: normal; /* Permite que el texto del título haga salto de línea */
+        text-align: center;
+        }
+
+        .logo-img {
+        width: 120px; /* Reducimos el ancho en móvil */
+        height: 60px;  /* Reducimos la altura en móvil */
+        }
+
+        /* 3. Ajuste de los enlaces del menú */
+
+
+
+
+
+
+        /* 4. Manejo del menú desplegable en pantallas táctiles */
+
+
+        /* Si deseas que los submenús se vean claros al tocarlos en móviles */
+
+    }
+
+
+    /* ==========================================
+    DISEÑO RESPONSIVE (Tablets y Móviles)
+   ========================================== */
+
+/* Para Tablets (pantallas Tablets 768px) */
+@media (max-width: 768px) {
+    .contenedor-imagen-central {
+        max-width: 90%;
+        margin: 1.5rem auto;
+    }
+
+    .imagen-fondo {
+        height: 280px; /* Reducimos la altura para que no ocupe toda la pantalla de la tablet */
+    }
+
+    .texto-encima h2 {
+        font-size: 2.1rem; /* Hacemos el título un poco más compacto */
+    }
+
+    .texto-encima p {
+        font-size: 1rem;
+    }
+}
+
+/* Para Móviles (pantallas Moviles 480px) */
+@media (min-width: 480px) {
+    .contenedor-imagen-central {
+        max-width: 95%;
+        border-radius: 8px;
+        margin: 1rem auto;
+    }
+
+    .imagen-fondo {
+        height: 220px; /* Altura ideal para smartphones */
+    }
+
+    .texto-encima {
+        padding: 1rem;
+    }
+
+    .texto-encima h2 {
+        font-size: 1.5rem; /* Tamaño optimizado para pantallas pequeñas */
+        letter-spacing: 1px;
+    }
+
+    .texto-encima p {
+        font-size: 0.85rem; /* Subtítulo legible sin desbordarse */
+    }
+}
+
+/* En móvil vuelven a colocarse una debajo de otra */
+@media (min-width: 480px) and (max-width: 768px){
+    .contenedor-tarjetas {
+        grid-template-columns: 1fr;
+    }
+
+    .tarjeta-seccion{
+    padding: 20px;
+    box-sizing: border-box;
+    }
+
+    .tarjeta-seccion:first-child {
+        border-right: none;
+        border-bottom: 1px solid rgba(16, 1, 31, 0.4);
+    }
+}
+.boton-musica {
+    padding-right: 10px;
+}

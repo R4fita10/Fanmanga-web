@@ -1,0 +1,532 @@
+body {
+    background-color: rgb(16, 1, 31);
+    background-image: none;
+}
+
+#intro         { 
+        position: fixed;
+        inset: 0;
+        background: silver;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        z-index: 9999;
+        animation: salir 1.5s ease 2s forwards;
+        }
+
+        #intro img {
+        width: 150px;
+        animation: aparecer 1.5s ease-out;
+        }
+
+        /* Animación de la imagen */
+        @keyframes aparecer {
+        0% {
+            transform: scale(0);
+            opacity: 0;
+        }
+
+        50% {
+            transform: scale(1.5);
+            opacity: 1;
+        }
+
+        100% {
+            transform: scale(3);
+            opacity: 1;
+        }
+        }
+
+        /* Desaparece la pantalla de introducción */
+        @keyframes salir {
+        0% {
+            opacity: 1;
+        }
+
+        100% {
+            opacity: 0;
+            visibility: hidden;
+        }
+        }
+
+            :root{
+            --color-menu: #2ED5FF;
+            --color-historia: #40FF00;
+            --button-color-light: #f5f0ff; /* Púrpura muy claro para el fondo */
+            --button-color-main: #6200ea;  /* Púrpura principal vibrante */
+            --button-color-dark: #3700b3;  /* Púrpura más oscuro para texto y detalles */
+            --button-color-gold: gold;
+            --button-color-carmesi: #f3254b;
+            --button-carmesi-dark: #c90536;
+            --button-black: #020202; /* Púrpura muy claro para el fondo */
+            --button-celeste: #89e7f3;
+            --button-celeste-dark: #4d9fe2;
+            --button-bosque: #5bd35f;
+            --button-bosque-dark: #145214;
+            --button-bosque-nav: #0B3D2E;
+            --button-radius-bos:#50c878;
+            --button-plata: #e6e6e6;
+            --button-dark-plata:#8a8a8a;
+            --button-color-esq:#E3F6F5;
+            --button-color-dxd:#7A0C14;
+            --button-dxd-dark:#15151C;
+            --button-radius: 12px;         /* Bordes redondeados */
+            --angle-size: 24px;            /* Tamaño de las esquinas diagonales */
+            }
+
+
+        @font-face {
+            font-family: "Cinzel";
+            src: url("./Cinzel-SemiBold.ttf") format("truetype");
+            font-weight: 400;
+            font-style: normal;
+        }
+
+
+    @font-face {
+        font-family: "Bodoni Moda";
+        src: url("./BodoniModa_9pt-SemiBoldItalic.ttf") format("truetype");
+        font-style: normal;
+        font-weight: 300;
+        
+    }
+
+    @font-face {
+        font-family: "Playfair Display";
+        src: url("./PlayfairDisplay-MediumItalic.ttf") format("truetype");
+        font-style: italic;
+        font-weight: 500;
+    }
+
+    @font-face {
+        font-family: "Cloister";
+        src: url("./CloisterBlack.ttf") format("truetype");
+        font-style: normal;
+        font-weight: 500;
+    }
+
+    @font-face {
+        font-family: "Old London";
+        src: url("./OldLondon.ttf") format("truetype");
+        font-style: normal;
+        font-weight: 700;
+    }
+
+    @font-face {
+        font-family: "Old Londona";
+        src: url("./Olondona.otf") format("truetype");
+        font-style: normal;
+        font-weight: 700;
+    }
+
+    .bloque-logo {
+        display: flex;
+        align-items: center;
+        white-space: nowrap;
+    }
+
+
+    .logo-img {
+        width: 200px;       /* Ancho del logo */
+        height: 90px;      /* Alto del logo */
+        object-fit: contain; /* Mantiene la proporción de la imagen sin deformarla */
+        display: inline-block;
+        animation: moverDerechaInfinita 3s linear infinite;
+    }
+
+
+    @keyframes moverDerechaInfinita {
+    0% {
+        transform: translateX(-80%); /* Empieza completamente fuera por la izquierda */
+    }
+    100% {
+        transform: translateX(15%); 
+    }
+    }
+
+    h1 {    
+            font-family: "Cloister", serif;
+            font-weight: 500;
+            color: var(--button-carmesi-dark);
+            font-style:oblique;
+            text-align: center;
+            font-size: 3rem;
+            text-transform: uppercase;
+        }   
+
+
+    h2  { 
+            color:var(--button-carmesi-dark);
+            font-family: "Old London", serif;
+            font-weight: 500;
+            text-align: center;
+            margin: auto;
+            max-height:700px;
+            max-width: 700px;
+            font-size: 3rem;
+        
+        }
+
+    h3    { 
+            color:rgb(16, 1, 31);
+            font-style: oblique;
+            text-align: left;
+            margin: auto;
+            max-height: 700px;
+            max-width: 1500px;
+            font-size: 25px;
+            padding-top: 10px;
+        
+        }
+
+
+    .sub-encabezado {
+            color:rgb(16, 1, 31);
+            font-style: oblique;
+            text-align: center;
+            margin: auto;
+            max-height: 700px;
+            max-width: 1500px;
+            font-size: 25px;
+    }
+
+
+    .lista           { 
+            color:rgb(16, 1, 31);
+            font-family: cursive;
+            font-size: 16px;
+            margin: 25px 20px 25px 20px;
+            flex: 1;
+            margin: 15px; /* Margen propio de cada párrafo */
+            padding: 10px; /* Espacio interno dentro del texto */ 
+            margin-top: 25px;
+            }
+
+
+    .negrita    { 
+                font-weight: bolder;
+            }      
+
+
+
+
+            /* Lista del menú principal */
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+            /* Menú Desplegable */
+
+
+
+
+            /* Simulación de optgroup (Categorías) */
+
+
+            /* Enlaces dentro del desplegable */
+
+
+
+
+
+
+
+
+            /* Enlaces dentro del desplegable cambios */
+
+
+
+
+
+
+
+
+
+    .inicio     { 
+            color: #3d1947;
+            font-style: italic;
+            text-align: center;
+            margin: auto;
+            max-height:700px;
+            max-width: 700px;
+            font-size: 25px;
+        }
+
+
+    .contenedor-parrafos    {
+                                display: flex;        /* Alinea los hijos en una fila horizontal */
+                                gap: 20px;           /* Separación o espacio entre los dos párrafos */
+    }
+
+
+    .parrafo {
+            flex: 1;             /* Hace que ambos párrafos ocupen exactamente el mismo ancho */
+            color: silver;
+            font-style: italic;
+            font-size: 18px;
+            margin: auto;
+            max-height: 500px;
+            max-width: 500px;
+            text-align: center;
+            margin: 10px 20px 20px 10px;
+    }
+
+    .parrafo-destacado {
+                color: rgb(0, 0, 0);
+            padding: 2px 5px;
+            border-radius: 4px; /* Opcional: bordes redondeados */
+            font-style: italic;
+            font-size: 18px;
+            margin: 10px 20px 20px 10px;
+    }
+
+    .contenedor-cabeza {
+        max-width: 1100px; /* Limita el ancho máximo del contenido */
+        margin: 0 auto;    /* Centra automáticamente el bloque en la pantalla */
+        background: rgba(245, 232, 190, 0.82);
+    padding: 20px 35px;
+    border-radius: 5px;   /* Margen interno de seguridad para teléfonos */
+        /* Agrega este espacio para despegarlo de los enlaces superiores */
+        margin-top: 30px;
+    }
+
+        .contenedor-tarjeta {
+        max-width: 1000px; /* Limita el ancho máximo del contenido */
+        margin: 0 auto;    /* Centra automáticamente el bloque en la pantalla */
+        padding: 0 20px;   /* Margen interno de seguridad para teléfonos */
+        /* Agrega este espacio para despegarlo de los enlaces superiores */
+        margin-top: 30px;
+    }
+
+
+    .cuerpo     { 
+            font-family: "Bodoni Moda", serif;
+            font-weight: 300;
+            font-size: 15px;
+            margin: 25px 10px 25px 20px;
+            flex: 1;
+            margin: 10px; /* Margen propio de cada párrafo */
+            padding: 2px; /* Espacio interno dentro del texto */ 
+            margin-top: 10px;
+            }
+
+    
+    .texto    { 
+            font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+            font-size: 18px;
+            margin: 10px; /* 10px en los 4 lados */
+            flex: 1;
+            margin: 10px; /* Margen propio de cada párrafo */
+            padding: 2px; /* Espacio interno dentro del texto */ 
+            margin-top: 10px;
+    }
+
+
+    .spina     { 
+            background-color: #000000; /* Color de fondo (puedes cambiarlo por el color que quieras) */
+            color: #f3e8e8;            /* Color del texto para mantener buen contraste */
+            padding: 2px 4px;          /* Pequeño espacio interno para que el color de fondo no quede pegado al texto */
+            border-radius: 2px;        /* Bordes suavemente redondeados */
+    }
+
+    ol        {
+        color:rgb(16, 1, 31);
+            font-family: "Bodoni Moda", serif;
+            font-weight: 300;
+            font-size: 17px;
+            margin: 25px 10px 25px 20px;
+            flex: 1;
+            margin: 10px; /* Margen propio de cada párrafo */
+            padding: 2px; /* Espacio interno dentro del texto */ 
+            margin-top: 10px;
+    }
+
+
+    /* ==========================================================================
+    ESTILOS GENERALES DE LA SECCIÓN
+   ========================================================================== */
+.seccion-clan {
+    max-width: 1200px;
+    margin: 40px auto;
+    background: rgba(245, 232, 190, 0.82);
+    padding: 20px 35px;
+    border-radius: 5px;
+    font-family: Arial, sans-serif;
+}
+
+.titulo-clan {
+    text-align: center;
+    font-size: 2.2rem;
+    color: #1a252f;
+    margin-bottom: 30px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+.titulo-jerarquia {
+    font-family: "Playfair Display";
+    font-size: 1.6rem;
+    color: #2c3e50;
+    border-bottom: 2px solid #d4af37; /* Detalle dorado celestial */
+    padding-bottom: 8px;
+    margin-bottom: 20px;
+}
+
+.etiqueta-rol {
+    font-family: "Bodoni Moda";
+    display: inline-block;
+    font-size: 0.8rem;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: #b8860b;
+    margin-bottom: 8px;
+    font-weight: bold;
+}
+
+.sub-encabezado {
+    font-size: 1.4rem;
+    margin: 0 0 10px 0;
+    color: #111;
+}
+
+.texto-izquierda {
+    text-align: left;
+    line-height: 1.6;
+    color: #444;
+    font-size: 0.95rem;
+}
+
+
+p.texto-izquierda{
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #000000;
+}
+
+
+.tarjeta-padre,
+.tarjeta-hijo {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.tarjeta-padre .info-texto,
+.tarjeta-hijo .info-texto {
+    flex: 1;
+}
+
+.tarjeta-padre .foto-personaje,
+.tarjeta-hijo .foto-personaje {
+    width: 170px;
+    height: 170px;
+    object-fit: cover;
+    border-radius: 12px;
+    flex-shrink: 0;
+}
+
+.tarjeta-padre .foto-personaje {
+    border: 2px solid #d4af37;
+}
+
+.tarjeta-hijo .foto-personaje {
+    border: 2px solid #7f8c8d;
+}
+
+    /* ==========================================================================
+        RESPONSIVE (Ajustes para pantallas medianas y grandes)
+    ========================================================================== */
+@media (max-width: 768px) {
+    .tarjeta-padre,
+    .tarjeta-hijo {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .tarjeta-padre .foto-personaje,
+    .tarjeta-hijo .foto-personaje {
+        width: 100%;
+        max-width: 220px;
+        height: 220px;
+        margin-bottom: 15px;
+    }
+
+    .tarjeta-hijo {
+        display: flex;
+        flex-direction: column;
+    }
+}
+
+
+/* siguiente en telefonos chicos */
+
+        /* Modificaciones para telefonos, Tablets, POrtatiles y PC con @Media*/
+
+        /* Meta tag requerida en el <head> de tu HTML para que funcione en móviles:
+        <meta name="viewport" content="width=device-width, initial-scale=1.0"> 
+        */
+
+        /* Media query para pantallas de teléfonos y tablets (hasta de 1024) */
+        @media (min-width: 480px) and (max-width: 768px) {
+
+        /* 1. Ajuste del contenedor de la navegación */
+
+
+        /* 2. Ajuste del logo y texto */
+        .bloque-logo {
+        flex-direction: column; /* Coloca imagen y texto uno debajo del otro si no caben */
+        justify-content: center;
+        margin-bottom: 10px;
+        white-space: normal; /* Permite que el texto del título haga salto de línea */
+        text-align: center;
+        }
+
+        .logo-img {
+        width: 120px; /* Reducimos el ancho en móvil */
+        height: 60px;  /* Reducimos la altura en móvil */
+        }
+
+        /* 3. Ajuste de los enlaces del menú */
+
+
+
+
+
+
+        /* 4. Manejo del menú desplegable en pantallas táctiles */
+
+
+        /* Si deseas que los submenús se vean claros al tocarlos en móviles */
+
+    }

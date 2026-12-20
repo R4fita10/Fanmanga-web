@@ -1,0 +1,765 @@
+body {
+    background-color: rgb(16, 1, 31);
+    background-image: none;
+}
+
+#intro         { 
+        position: fixed;
+        inset: 0;
+        background: silver;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        z-index: 9999;
+        animation: salir 1.5s ease 2s forwards;
+        }
+
+        #intro img {
+        width: 150px;
+        animation: aparecer 1.5s ease-out;
+        }
+
+        /* Animación de la imagen */
+        @keyframes aparecer {
+        0% {
+            transform: scale(0);
+            opacity: 0;
+        }
+
+        50% {
+            transform: scale(1.5);
+            opacity: 1;
+        }
+
+        100% {
+            transform: scale(3);
+            opacity: 1;
+        }
+        }
+
+        /* Desaparece la pantalla de introducción */
+        @keyframes salir {
+        0% {
+            opacity: 1;
+        }
+
+        100% {
+            opacity: 0;
+            visibility: hidden;
+        }
+        }
+
+            :root{
+            --color-menu: #2ED5FF;
+            --color-menu-Transparente: #2ed5ff83;
+            --color-historia: #40FF00;
+            --button-color-light: #f5f0ff; /* Púrpura muy claro para el fondo */
+            --button-color-main: #6200ea;  /* Púrpura principal vibrante */
+            --button-color-dark: #3700b3;  /* Púrpura más oscuro para texto y detalles */
+            --button-color-gold: gold;
+            --button-color-carmesi: #f3254b;
+            --button-carmesi-dark: #c90536;
+            --button-black: #020202; /* Púrpura muy claro para el fondo */
+            --button-celeste: #89e7f3;
+            --button-celeste-dark: #4d9fe2;
+            --button-bosque: #5bd35f;
+            --fondo-bosque-Transparente: #00ff0850;
+            --button-bosque-dark: #145214;
+            --button-bosque-nav: #0B3D2E;
+            --button-radius-bos:#50c878;
+            --button-plata: #e6e6e6;
+            --button-dark-plata:#8a8a8a;
+            --button-color-esq:#E3F6F5;
+            --button-color-dxd:#7A0C14;
+            --button-dxd-dark:#15151C;
+            --button-radius: 12px;         /* Bordes redondeados */
+            --angle-size: 24px;            /* Tamaño de las esquinas diagonales */
+            }
+
+
+        @font-face {
+            font-family: "Cinzel";
+            src: url("./Cinzel-SemiBold.ttf") format("truetype");
+            font-weight: 400;
+            font-style: normal;
+        }
+
+        @font-face {
+            font-family: "Cormorant Garamond";
+            src: url("./CormorantGaramond-SemiBoldItalic.ttf") format("truetype");
+            font-weight: 400;
+            font-style: normal;
+        }
+
+    @font-face {
+        font-family: "Bodoni Moda";
+        src: url("./BodoniModa_9pt-SemiBoldItalic.ttf") format("truetype");
+        font-style: normal;
+        font-weight: 300;
+        
+    }
+
+    @font-face {
+        font-family: "Playfair Display";
+        src: url("./PlayfairDisplay-MediumItalic.ttf") format("truetype");
+        font-style: italic;
+        font-weight: 500;
+    }
+
+    @font-face {
+        font-family: "Cloister";
+        src: url("./CloisterBlack.ttf") format("truetype");
+        font-style: normal;
+        font-weight: 500;
+    }
+
+    @font-face {
+        font-family: "Old London";
+        src: url("./OldLondon.ttf") format("truetype");
+        font-style: normal;
+        font-weight: 700;
+    }
+
+    @font-face {
+        font-family: "Old Londona";
+        src: url("./Olondona.otf") format("truetype");
+        font-style: normal;
+        font-weight: 700;
+    }
+
+    .bloque-logo {
+        display: flex;
+        align-items: center;
+        white-space: nowrap;
+    }
+
+
+    .logo-img {
+        width: 200px;       /* Ancho del logo */
+        height: 90px;      /* Alto del logo */
+        object-fit: contain; /* Mantiene la proporción de la imagen sin deformarla */
+        display: inline-block;
+        animation: moverDerechaInfinita 3s linear infinite;
+    }
+
+
+    @keyframes moverDerechaInfinita {
+    0% {
+        transform: translateX(-80%); /* Empieza completamente fuera por la izquierda */
+    }
+    100% {
+        transform: translateX(15%); 
+    }
+    }
+
+    h1 {    
+            font-family: "Old London", serif;
+            font-weight: 500;
+            text-align: center;
+            font-size: 4rem;
+            color: var(--button-bosque-dark);
+        }   
+
+
+    h2  { 
+            font-family: "Old London", serif;
+            font-weight: 500;
+            text-align: center;
+            margin: auto;
+            max-height:700px;
+            max-width: 700px;
+            font-size: 40px;
+            color: var(--button-bosque-nav);
+        }
+        
+        h3    { 
+            color: var(--button-bosque);
+            text-align: left;
+            margin: auto;
+            max-height: 700px;
+            max-width: 1500px;
+            font-size: 2rem;
+            padding-top: 10px;
+            font-style: oblique;
+        }
+
+
+
+            /* Lista del menú principal */
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+            
+
+
+
+
+
+
+
+
+            /* Menú Desplegable */
+
+
+
+
+            /* Simulación de optgroup (Categorías) */
+
+
+            /* Enlaces dentro del desplegable */
+
+
+
+
+
+
+
+
+            /* Enlaces dentro del desplegable cambios */
+
+
+
+
+
+
+
+
+
+            .contenedor-cabeza {
+        max-width: 1100px; /* Limita el ancho máximo del contenido */
+        margin: 0 auto;    /* Centra automáticamente el bloque en la pantalla */
+        background: rgba(245, 232, 190, 0.82);
+    padding: 20px 35px;
+    border-radius: 5px;   /* Margen interno de seguridad para teléfonos */
+        /* Agrega este espacio para despegarlo de los enlaces superiores */
+        margin-top: 30px;
+        background-color: var(--fondo-bosque-Transparente);
+    }
+
+.texto    { 
+            font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+            font-size: 18px;
+            margin: 10px; /* 10px en los 4 lados */
+            flex: 1;
+            margin: 10px; /* Margen propio de cada párrafo */
+            padding: 2px; /* Espacio interno dentro del texto */ 
+            margin-top: 10px;
+    }
+
+/* 
+    ÁRBOL FAMILIAR
+ */
+
+.arbol-familiar {
+    width: 95%;
+    max-width: 1400px;
+    margin: 60px auto;
+    position: relative;
+}
+
+/* 
+    PADRES
+ */
+
+.padres {
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+    position: relative;
+}
+
+/* Línea que une a los padres */
+
+.padres::after {
+    content: "";
+    position: absolute;
+    width: 50px;
+    height: 2px;
+    background: #D4AF37;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+/* 
+    LÍNEA DESDE LOS PADRES
+*/
+
+.union-padres {
+    width: 2px;
+    height: 55px;
+    background: #D4AF37;
+    margin: 0 auto;
+    position: relative;
+}
+
+/* =========================
+    DESCENDENCIA
+========================= */
+
+.descendencia {
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+    position: relative;
+}
+
+/* Línea horizontal que conecta
+    a los cuatro hijos */
+
+.linea-hijos {
+    position: absolute;
+    height: 2px;
+    background: #D4AF37;
+    left: 12.5%;
+    right: 12.5%;
+    top: 0;
+}
+
+/* =========================
+    CADA HIJO
+========================= */
+
+.hijo {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* Línea vertical desde
+    la línea horizontal
+    hasta la tarjeta */
+
+.linea-hijo {
+    width: 2px;
+    height: 35px;
+    background: #D4AF37;
+    position: relative;
+    z-index: 2;
+}
+
+/* 
+    TARJETAS
+ */
+
+.tarjeta-personaje {
+    width: 100%;
+    min-height: 190px;
+    display: flex;
+    background: rgba(20, 20, 30, 0.92);
+    border: 2px solid var(--button-bosque);
+    border-radius: 15px;
+    overflow: hidden;
+    color: #F5F5F5;
+    box-sizing: border-box;
+}
+
+
+.imagen-personaje {
+    width: 105px;
+    min-width: 105px;
+    height: 190px;
+    background: rgba(0, 0, 0, 0.3);
+    overflow: hidden;
+}
+
+
+.imagen-personaje img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+
+
+.info-personaje {
+    padding: 14px;
+}
+
+
+.info-personaje h3 {
+    margin: 0 0 5px;
+    color: #D4AF37;
+    font-size: 18px;
+}
+
+
+.parentesco {
+    margin: 0 0 10px;
+    color: #B8B8C0;
+    font-style: italic;
+    font-size: 13px;
+}
+
+
+.descripcion {
+    margin: 0;
+    font-size: 13px;
+    line-height: 1.5;
+}
+/* Tabla de diferencias (no se que mas ponerle) */
+
+.tabla-clanes {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    margin: 30px 0;
+}
+
+.tabla-clanes table {
+    width: 90%;
+    max-width: 1200px;
+    border-collapse: separate;
+    border-spacing: 0;
+    border: 2px solid var(--button-bosque);
+    border-radius: 15px;
+    overflow: hidden;
+    background: rgba(15, 15, 25, 0.92);
+    color: #F5F5F5;
+}
+
+.tabla-clanes th {
+    background: rgba(212, 175, 55, 0.18);
+    color: var(--button-bosque);
+    font-size: 17px;
+    padding: 16px;
+    text-align: center;
+    border-bottom: 2px solid var(--button-bosque);
+}
+
+.tabla-clanes td {
+    padding: 18px;
+    text-align: center;
+    vertical-align: middle;
+    border-bottom: 1px solid rgba(212, 175, 55, 0.35);
+    line-height: 1.5;
+}
+
+.tabla-clanes tr:last-child td {
+    border-bottom: none;
+}
+
+.tabla-clanes .clan {
+    color: var(--button-bosque);
+    font-weight: bold;
+    font-size: 18px;
+}
+
+
+#myCarousel {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+#myCarousel .carousel-item {
+    height: 400px;
+    background: #111;
+}
+
+#myCarousel .carousel-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    display: block;
+}
+
+/* PÍE DE LA PÁGINA */
+
+footer{
+    text-align: center;
+    background-color:var(--button-bosque);
+    color: var(--button-dxd-dark);
+    margin-top: 1%;
+    padding: 1%;
+}
+
+    /* @Media para pantallas de moviles y tablets */
+        @media (min-width: 480px) and (max-width: 768px) {
+
+        /* 1. Ajuste del contenedor de la navegación */
+
+
+        /* 2. Ajuste del logo y texto */
+        .bloque-logo {
+        flex-direction: column; /* Coloca imagen y texto uno debajo del otro si no caben */
+        justify-content: center;
+        margin-bottom: 10px;
+        white-space: normal; /* Permite que el texto del título haga salto de línea */
+        text-align: center;
+        }
+
+        .logo-img {
+        width: 120px; /* Reducimos el ancho en móvil */
+        height: 60px;  /* Reducimos la altura en móvil */
+        }
+
+        /* 3. Ajuste de los enlaces del menú */
+
+
+
+
+
+
+        /* 4. Manejo del menú desplegable en pantallas táctiles */
+
+
+        /* Si deseas que los submenús se vean claros al tocarlos en móviles */
+
+    }
+
+
+@media (max-width: 768px) {
+
+    .arbol-familiar {
+        width: 94%;
+        margin: 40px auto;
+    }
+
+    /* 
+    PADRES
+     */
+    .padres {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    /* En móvil eliminamos
+        la línea horizontal */
+    .padres::after {
+        display: none;
+    }
+
+
+    /* Línea vertical entre
+        padre y madre */
+    .union-padres {
+        height: 40px;
+    }
+
+
+    /* =========================
+    HIJOS
+    ========================= */
+    .descendencia {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    /* En móvil la línea horizontal
+        ya no es necesaria */
+    .linea-hijos {
+        display: none;
+    }
+
+
+    /* Línea vertical de cada hijo */
+    .linea-hijo {
+        height: 25px;
+    }
+
+
+    /* =========================
+    TARJETAS
+    ========================= */
+    .tarjeta-personaje {
+        width: 100%;
+        min-height: 160px;
+    }
+
+
+    /* Imagen más pequeña */
+    .imagen-personaje {
+        width: 100px;
+        min-width: 100px;
+        height: 160px;
+    }
+
+    .info-personaje {
+        padding: 12px;
+    }
+
+    .info-personaje h3 {
+        font-size: 17px;
+    }
+
+    .descripcion {
+        font-size: 12px;
+        line-height: 1.4;
+    }
+
+}
+
+    /* ========================================
+    TABLETS
+    768px - 1100px
+======================================== */
+
+@media (max-width: 1100px) {
+
+    .arbol-familiar {
+        width: 92%;
+    }
+
+    /* Los 4 hijos pasan a 2 columnas */
+
+    .descendencia {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 35px 25px;
+    }
+
+    /* La línea horizontal superior
+        conecta las dos columnas */
+
+    .linea-hijos {
+        left: 25%;
+        right: 25%;
+    }
+
+    .tarjeta-personaje {
+        width: 100%;
+    }
+
+}
+
+/* =========================
+    TABLET
+   ========================= */
+
+@media (max-width: 1000px) {
+
+    .tabla-clanes {
+        width: 100%;
+        padding: 0 15px;
+        box-sizing: border-box;
+    }
+
+    .tabla-clanes table {
+        width: 100%;
+    }
+
+    .tabla-clanes th {
+        font-size: 14px;
+        padding: 12px;
+    }
+
+    .tabla-clanes td {
+        font-size: 13px;
+        padding: 12px;
+    }
+
+    .tabla-clanes .clan {
+        font-size: 16px;
+    }
+}
+
+
+/* =========================
+    MÓVIL
+   ========================= */
+
+@media (max-width: 700px) {
+
+    .tabla-clanes {
+        display: block;
+        width: 100%;
+        padding: 0 10px;
+        box-sizing: border-box;
+    }
+
+    .tabla-clanes table {
+        width: 100%;
+        border: none;
+        background: transparent;
+        border-spacing: 0;
+    }
+
+    /* Ocultamos las cabeceras */
+    .tabla-clanes thead {
+        display: none;
+    }
+
+    /* Cada clan se convierte en una tarjeta */
+    .tabla-clanes tbody,
+    .tabla-clanes tr,
+    .tabla-clanes td {
+        display: block;
+        width: 100%;
+        box-sizing: border-box;
+    }
+
+    .tabla-clanes tr {
+        margin-bottom: 25px;
+        border: 2px solid var(--button-bosque);
+        border-radius: 15px;
+        overflow: hidden;
+        background: rgba(15, 15, 25, 0.94);
+    }
+
+    .tabla-clanes td {
+        padding: 15px;
+        text-align: left;
+        border: none;
+        border-bottom: 1px solid rgba(212, 175, 55, 0.35);
+        line-height: 1.5;
+        font-size: 13px;
+    }
+
+    .tabla-clanes td:last-child {
+        border-bottom: none;
+    }
+
+    /* Nombre del clan */
+    .tabla-clanes td.clan {
+        text-align: center;
+        color: var(--button-bosque);
+        font-size: 19px;
+        font-weight: bold;
+        background: rgba(212, 175, 55, 0.12);
+        padding: 16px;
+    }
+
+    /* Títulos de cada apartado */
+    .tabla-clanes td[data-label]::before {
+        content: attr(data-label);
+        display: block;
+        margin-bottom: 8px;
+        color: var(--button-bosque);
+        font-weight: bold;
+        font-size: 13px;
+        text-transform: uppercase;
+        letter-spacing: 0.5px;
+    }
+
+    /* No repetir "Clan" encima del nombre */
+    .tabla-clanes td.clan::before {
+        display: none;
+    }
+}

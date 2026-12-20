@@ -1,0 +1,238 @@
+* {
+    box-sizing: border-box;
+}
+
+html,
+body {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: rgb(16, 1, 31);
+    background-image: none;
+}
+
+
+/* colores que no he usado (ALGUNOS)*/
+
+:root{
+            --color-menu: #2ED5FF;
+            --color-menu-Transparente: #2ed5ff83;
+            --color-historia: #40FF00;
+            --button-color-light: #f5f0ff; 
+            --button-color-main: #6200ea;  
+            --button-color-dark: #3700b3;  
+            --button-morado: #03009e;
+            --fondo-morado-trans: #3600b3bd;
+            --color-gold: gold;
+            --button-color-carmesi: #f3254b;
+            --button-carmesi-dark: #c90536;
+            --button-black: #020202; 
+            --button-celeste: #89e7f3;
+            --button-celeste-dark: #4d9fe2;
+            --button-bosque: #5bd35f;
+            --fondo-rojo-Transparente: #c90505a9;
+            --button-bosque-nav: #0B3D2E;
+            --button-radius-bos:#50c878;
+            --color-gold-dark: goldenrod;
+            }
+
+
+        @font-face {
+            font-family: "Cinzel";
+            src: url("./Cinzel-SemiBold.ttf") format("truetype");
+            font-weight: 400;
+            font-style: normal;
+        }
+
+        @font-face {
+            font-family: "Cormorant Garamond";
+            src: url("./CormorantGaramond-SemiBoldItalic.ttf") format("truetype");
+            font-weight: 400;
+            font-style: normal;
+        }
+
+    @font-face {
+        font-family: "Bodoni Moda";
+        src: url("./BodoniModa_9pt-SemiBoldItalic.ttf") format("truetype");
+        font-style: normal;
+        font-weight: 300;
+        
+    }
+
+    @font-face {
+        font-family: "Playfair Display";
+        src: url("./PlayfairDisplay-MediumItalic.ttf") format("truetype");
+        font-style: italic;
+        font-weight: 500;
+    }
+
+    @font-face {
+        font-family: "Cloister";
+        src: url("./CloisterBlack.ttf") format("truetype");
+        font-style: normal;
+        font-weight: 500;
+    }
+
+    @font-face {
+        font-family: "Old London";
+        src: url("./OldLondon.ttf") format("truetype");
+        font-style: normal;
+        font-weight: 700;
+    }
+
+    @font-face {
+        font-family: "Old Londona";
+        src: url("./Olondona.otf") format("truetype");
+        font-style: normal;
+        font-weight: 700;
+    }
+
+    .main-header {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 0.5rem;
+    padding: 1rem 2rem;
+    width: 100%;
+    box-sizing: border-box;
+    border-radius: 5px;
+
+    }
+
+    .bloque-logo {
+        display: flex;
+        align-items: center;
+        white-space: nowrap;
+    }
+
+
+    .logo-img {
+        width: 200px;       
+        height: 90px;      
+        object-fit: contain;
+        display: inline-block;
+        animation: moverDerechaInfinita 3s linear infinite;
+    }
+
+    h1 {    
+            font-family: "Old London", serif;
+            font-weight: 500;
+            text-align: center;
+            font-size: 4rem;
+            color: var(--fondo-rojo-Transparente
+            );
+        }   
+
+
+    h2  { 
+            font-family: "Old London", serif;
+            font-weight: 500;
+            text-align: center;
+            margin: auto;
+            max-height:700px;
+            max-width: 700px;
+            font-size: 2.5rem;
+            background-color: rgba(63, 3, 3, 0.685);
+            color: var(--button-color-light);
+        }
+        
+    h3  { 
+
+            font-family: "Cinzel", serif;
+            font-weight: 500;
+            text-align: center;
+            max-height: 700px;
+            max-width: 1500px;
+            font-size: 1.2rem;
+            font-style: oblique;
+        }
+
+
+
+            /* MENU */
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+            
+
+
+
+
+
+
+
+
+            
+
+
+
+
+
+
+
+            
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* */
+
+.contenedores-parrafos {
+    max-width: 1200px;
+    margin: 50px auto 0; 
+    padding: 20px 30px;
+    border-radius: 10px;
+    background-color: rgba(116, 5, 5, 0.884);
+}
+
+
+.parrafos {
+    font-family: "Cormorant Garamond";
+    font-size: 1.3rem;
+    margin: 10px;
+    flex: 1;
+    padding: 2px;
+    color: var(--button-color-light);
+}

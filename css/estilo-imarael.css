@@ -1,0 +1,453 @@
+body {
+    background-color: rgb(16, 1, 31);
+    background-image: none;
+}
+
+#intro         { 
+        position: fixed;
+        inset: 0;
+        background: silver;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        z-index: 9999;
+        animation: salir 1.5s ease 2s forwards;
+        }
+
+        #intro img {
+        width: 150px;
+        animation: aparecer 1.5s ease-out;
+        }
+
+        /* Animación de la imagen */
+        @keyframes aparecer {
+        0% {
+            transform: scale(0);
+            opacity: 0;
+        }
+
+        50% {
+            transform: scale(1.5);
+            opacity: 1;
+        }
+
+        100% {
+            transform: scale(3);
+            opacity: 1;
+        }
+        }
+
+        /* Desaparece la pantalla de introducción */
+        @keyframes salir {
+        0% {
+            opacity: 1;
+        }
+
+        100% {
+            opacity: 0;
+            visibility: hidden;
+        }
+        }
+
+            :root{
+            --color-menu: #2ED5FF;
+            --color-menu-Transparente: #2ed5ff83;
+            --color-historia: #40FF00;
+            --button-color-light: #f5f0ff; /* Púrpura muy claro para el fondo */
+            --button-color-main: #6200ea;  /* Púrpura principal vibrante */
+            --button-color-dark: #3700b3;  /* Púrpura más oscuro para texto y detalles */
+            --button-color-gold: gold;
+            --button-color-carmesi: #f3254b;
+            --button-carmesi-dark: #c90536;
+            --button-black: #020202; /* Púrpura muy claro para el fondo */
+            --button-celeste: #89e7f3;
+            --button-celeste-dark: #4d9fe2;
+            --button-bosque: #5bd35f;
+            --button-bosque-dark: #145214;
+            --button-bosque-nav: #0B3D2E;
+            --button-radius-bos:#50c878;
+            --button-plata: #e6e6e6;
+            --button-dark-plata:#8a8a8a;
+            --button-color-esq:#E3F6F5;
+            --button-color-dxd:#7A0C14;
+            --button-dxd-dark:#15151C;
+            --button-radius: 12px;         /* Bordes redondeados */
+            --angle-size: 24px;            /* Tamaño de las esquinas diagonales */
+            }
+
+
+        @font-face {
+            font-family: "Cinzel";
+            src: url("./Cinzel-SemiBold.ttf") format("truetype");
+            font-weight: 400;
+            font-style: normal;
+        }
+
+        @font-face {
+            font-family: "Cormorant Garamond";
+            src: url("./CormorantGaramond-SemiBoldItalic.ttf") format("truetype");
+            font-weight: 400;
+            font-style: normal;
+        }
+
+    @font-face {
+        font-family: "Bodoni Moda";
+        src: url("./BodoniModa_9pt-SemiBoldItalic.ttf") format("truetype");
+        font-style: normal;
+        font-weight: 300;
+        
+    }
+
+    @font-face {
+        font-family: "Playfair Display";
+        src: url("./PlayfairDisplay-MediumItalic.ttf") format("truetype");
+        font-style: italic;
+        font-weight: 500;
+    }
+
+    @font-face {
+        font-family: "Cloister";
+        src: url("./CloisterBlack.ttf") format("truetype");
+        font-style: normal;
+        font-weight: 500;
+    }
+
+    @font-face {
+        font-family: "Old London";
+        src: url("./OldLondon.ttf") format("truetype");
+        font-style: normal;
+        font-weight: 700;
+    }
+
+    @font-face {
+        font-family: "Old Londona";
+        src: url("./Olondona.otf") format("truetype");
+        font-style: normal;
+        font-weight: 700;
+    }
+
+    .bloque-logo {
+        display: flex;
+        align-items: center;
+        white-space: nowrap;
+    }
+
+
+    .logo-img {
+        width: 200px;       /* Ancho del logo */
+        height: 90px;      /* Alto del logo */
+        object-fit: contain; /* Mantiene la proporción de la imagen sin deformarla */
+        display: inline-block;
+        animation: moverDerechaInfinita 3s linear infinite;
+    }
+
+
+    @keyframes moverDerechaInfinita {
+    0% {
+        transform: translateX(-80%); /* Empieza completamente fuera por la izquierda */
+    }
+    100% {
+        transform: translateX(15%); 
+    }
+    }
+
+    h1 {    
+            font-family: "Old London", serif;
+            font-weight: 500;
+            text-align: center;
+            font-size: 4rem;
+            color: var(--button-celeste);
+        }   
+
+
+    h2  { 
+            font-family: "Old London", serif;
+            font-weight: 500;
+            text-align: center;
+            margin: auto;
+            max-height:700px;
+            max-width: 700px;
+            font-size: 40px;
+            color: #0d56f3;
+        }
+
+    h3    { 
+            color: #1152df;
+            text-align: left;
+            margin: auto;
+            max-height: 700px;
+            max-width: 1500px;
+            font-size: 2rem;
+            padding-top: 10px;
+            font-family: "Old Londona", serif;
+        }
+
+
+
+            /* Lista del menú principal */
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+            
+
+
+
+
+
+
+
+
+            /* Menú Desplegable */
+
+
+
+
+            /* Simulación de optgroup (Categorías) */
+
+
+            /* Enlaces dentro del desplegable */
+
+
+
+
+
+
+
+
+            /* Enlaces dentro del desplegable cambios */
+
+
+
+
+
+
+
+
+
+            .contendor-cabeza {
+        max-width: 1100px; /* Limita el ancho máximo del contenido */
+        margin: 0 auto;    /* Centra automáticamente el bloque en la pantalla */
+        background: rgba(245, 232, 190, 0.82);
+    padding: 20px 35px;
+    border-radius: 5px;   /* Margen interno de seguridad para teléfonos */
+        /* Agrega este espacio para despegarlo de los enlaces superiores */
+        margin-top: 30px;
+        background-color: var(--color-menu-Transparente);
+    }
+
+    .inicio     { 
+            color: #3d1947;
+            font-style: italic;
+            text-align: center;
+            margin: auto;
+            max-height:700px;
+            max-width: 700px;
+            font-size: 25px;
+    }
+
+.texto    { 
+            font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+            font-size: 18px;
+            margin: 10px; /* 10px en los 4 lados */
+            flex: 1;
+            margin: 10px; /* Margen propio de cada párrafo */
+            padding: 2px; /* Espacio interno dentro del texto */ 
+            margin-top: 10px;
+    }
+
+li        {
+        color:rgb(16, 1, 31);
+            font-family:"Cormorant Garamond", serif;
+            font-weight: 400;
+            font-size: 1.3rem;
+            margin: 25px 10px 25px 20px;
+            flex: 1;
+            margin: 10px; /* Margen propio de cada párrafo */
+            padding: 2px; /* Espacio interno dentro del texto */ 
+            margin-top: 10px;
+            font-size: bold;
+            list-style: none;
+    }
+
+    /* Contenedor Principal */
+    .imarael-container {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 1rem;
+    font-family: 'Montserrat', sans-serif;
+    background: rgba(245, 232, 190, 0.82);
+    }
+
+    /* Tarjeta Individual */
+    .imarael-card {
+    display: flex;
+    flex-direction: row;
+    border: 1px solid #3d3220;
+    border-left: 4px solid #c8963e;
+    border-radius: 6px;
+    overflow: hidden;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.5);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .imarael-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 14px 30px rgba(200, 150, 62, 0.15);
+    }
+
+    /* Contenedor de Imagen (Izquierda) */
+    .imarael-image {
+    flex: 0 0 320px;
+    position: relative;
+    overflow: hidden;
+    background-color: #08070a;
+    }
+
+    .imarael-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    filter: brightness(0.9) contrast(1.05);
+    transition: filter 0.3s ease;
+    }
+
+    .imarael-card:hover .imarael-image img {
+    filter: brightness(1) contrast(1.1);
+    }
+
+    /* Contenido (Derecha) */
+    .imarael-content {
+    flex: 1;
+    padding: 1.8rem;
+    display: flex;
+    flex-direction: column;
+    }
+
+    /* Encabezado */
+    .imarael-header {
+    border-bottom: 1px solid #2a2216;
+    padding-bottom: 0.8rem;
+    margin-bottom: 1rem;
+    
+    }
+
+    .imarael-role {
+    display: inline-block;
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    color: #c8963e;
+    font-weight: 500;
+    }
+
+    .imarael-header h2 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 2.1rem;
+    color: black;
+    margin: 0.2rem 0;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+    }
+
+    .imarael-stats {
+    font-size: 0.85rem;
+    color: #a09582;
+    font-style: italic;
+    }
+
+    /* Cuerpo de Texto */
+    .imarael-body {
+    font-size: 0.93rem;
+    line-height: 1.6;
+    color: black;
+    display: flex;
+    flex-direction: column;
+    gap: 0.8rem;
+    }
+
+    .imarael-body p {
+    margin: 0;
+    font-weight: 300;
+    }
+
+    /* Diseño Responsivo para Pantallas Pequeñas */
+    @media (max-width: 768px) {
+    .imarael-card {
+        flex-direction: column;
+    }
+
+    .imarael-image {
+        flex: none;
+        height: 350px;
+        width: 100%;
+    }
+
+    .imarael-content {
+        padding: 1.2rem;
+    }
+    }
+
+
+/* @Media para pantallas de moviles y tablets
+/* Media query para pantallas de teléfonos y tablets (hasta de 1024) */
+        @media (min-width: 480px) and (max-width: 768px) {
+
+        /* 1. Ajuste del contenedor de la navegación */
+
+
+        /* 2. Ajuste del logo y texto */
+        .bloque-logo {
+        flex-direction: column; /* Coloca imagen y texto uno debajo del otro si no caben */
+        justify-content: center;
+        margin-bottom: 10px;
+        white-space: normal; /* Permite que el texto del título haga salto de línea */
+        text-align: center;
+        }
+
+        .logo-img {
+        width: 120px; /* Reducimos el ancho en móvil */
+        height: 60px;  /* Reducimos la altura en móvil */
+        }
+
+        /* 3. Ajuste de los enlaces del menú */
+
+
+
+
+
+
+        /* 4. Manejo del menú desplegable en pantallas táctiles */
+
+
+        /* Si deseas que los submenús se vean claros al tocarlos en móviles */
+
+    }

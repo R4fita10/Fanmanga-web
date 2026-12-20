@@ -1,0 +1,521 @@
+* {
+    box-sizing: border-box;
+}
+
+html,
+body {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: rgb(16, 1, 31);
+    background-image: none;
+}
+
+:root{
+            --color-menu: #2ED5FF;
+            --color-menu-Transparente: #2ed5ff83;
+            --color-historia: #40FF00;
+            --button-color-light: #f5f0ff; /* Púrpura muy claro para el fondo */
+            --button-color-main: #6200ea;  /* Púrpura principal vibrante */
+            --button-color-dark: #3700b3;  /* Púrpura más oscuro para texto y detalles */
+            --button-morado: #03009e;  /* Púrpura más oscuro para texto y detalles */
+            --fondo-morado-trans: #3600b3bd;
+            --button-color-gold: gold;
+            --button-color-carmesi: #f3254b;
+            --button-carmesi-dark: #c90536;
+            --button-black: #020202; /* Púrpura muy claro para el fondo */
+            --button-celeste: #89e7f3;
+            --button-celeste-dark: #4d9fe2;
+            --button-bosque: #5bd35f;
+            --fondo-rojo-Transparente: #c90505a9;
+            --button-bosque-dark: #145214;
+            --button-bosque-nav: #0B3D2E;
+            --button-radius-bos:#50c878;
+            --button-plata: #e6e6e6;
+            --button-dark-plata:#8a8a8a;
+            --button-plata-trans: #e6e6e6cc;
+            --button-color-esq:#E3F6F5;
+            --button-color-dxd:#7A0C14;
+            --button-dxd-dark:#15151C;
+            --button-trans-dark:#1a1c20c4;
+            --principal-color: forestgreen;
+            --texto-Principal: goldenrod;
+            --button-radius: 12px;         /* Bordes redondeados */
+            --angle-size: 24px;            /* Tamaño de las esquinas diagonales */
+            }
+
+
+        @font-face {
+            font-family: "Cinzel";
+            src: url("./Cinzel-SemiBold.ttf") format("truetype");
+            font-weight: 400;
+            font-style: normal;
+        }
+
+        @font-face {
+            font-family: "Cormorant Garamond";
+            src: url("./CormorantGaramond-SemiBoldItalic.ttf") format("truetype");
+            font-weight: 400;
+            font-style: normal;
+        }
+
+    @font-face {
+        font-family: "Bodoni Moda";
+        src: url("./BodoniModa_9pt-SemiBoldItalic.ttf") format("truetype");
+        font-style: normal;
+        font-weight: 300;
+        
+    }
+
+    @font-face {
+        font-family: "Playfair Display";
+        src: url("./PlayfairDisplay-MediumItalic.ttf") format("truetype");
+        font-style: italic;
+        font-weight: 500;
+    }
+
+    @font-face {
+        font-family: "Cloister";
+        src: url("./CloisterBlack.ttf") format("truetype");
+        font-style: normal;
+        font-weight: 500;
+    }
+
+    @font-face {
+        font-family: "Old London";
+        src: url("./OldLondon.ttf") format("truetype");
+        font-style: normal;
+        font-weight: 700;
+    }
+
+    @font-face {
+        font-family: "Old Londona";
+        src: url("./Olondona.otf") format("truetype");
+        font-style: normal;
+        font-weight: 700;
+    }
+
+    .main-header {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 0.5rem;
+    padding: 1rem 2rem;
+    width: 100%;
+    box-sizing: border-box;
+    border-radius: 5px;
+    border: 1px solid rgba(218, 165, 32, 0.651);
+    box-shadow: 1px 1px 5px 9px rgba(218, 165, 32, 0.5);
+    }
+
+    .bloque-logo {
+        display: flex;
+        align-items: center;
+        white-space: nowrap;
+    }
+
+
+    .logo-img {
+        width: 200px;       /* Ancho del logo */
+        height: 90px;      /* Alto del logo */
+        object-fit: contain; /* Mantiene la proporción de la imagen sin deformarla */
+        display: inline-block;
+        animation: moverDerechaInfinita 3s linear infinite;
+    }
+
+    h1 {    
+            font-family: "Old London", serif;
+            font-weight: 500;
+            text-align: center;
+            font-size: 4rem;
+            color: var(--texto-Principal);
+        }   
+
+
+    h2  { 
+            font-family: "Old London", serif;
+            font-weight: 500;
+            text-align: center;
+            margin: auto;
+            max-height:700px;
+            max-width: 700px;
+            font-size: 2.5rem;
+            background-color: rgb(214, 212, 212);
+        }
+        
+        h3    { 
+            font-family: "Cinzel", serif;
+            font-weight: 500;
+            text-align: center;
+            max-height: 700px;
+            max-width: 1500px;
+            font-size: 0.8rem;
+            font-style: oblique;
+        }
+
+
+
+            /* Lista del menú principal */
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+            
+
+
+
+
+
+
+
+
+            /* Menú Desplegable */
+
+
+
+
+            /* Simulación de optgroup (Categorías) */
+
+
+            /* Enlaces dentro del desplegable */
+
+
+
+
+
+
+
+
+            /* Enlaces dentro del desplegable cambios */
+
+
+
+
+
+
+
+
+
+.contenedor-de-texto {
+    max-width: 1000px;
+    margin: 100px auto 0; 
+    padding: 20px 30px;
+    border-radius: 12px;
+    background-color: rgb(214, 212, 212);
+    border: 1px solid rgba(16, 1, 31);
+    box-shadow: 1px 1px 14px 13px rgba(85, 84, 84, 0.56);
+}
+
+.revelar-al-desplazarse {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: opacity 0.7s ease, transform 0.7s ease;
+}
+
+.revelar-al-desplazarse.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .revelar-al-desplazarse {
+        opacity: 1;
+        transform: none;
+        transition: none;
+    }
+}
+
+@media (max-width: 768px) {
+    .revelar-al-desplazarse {
+        transform: translateY(18px);
+        transition-duration: 0.55s;
+    }
+}
+
+
+.parrafos {
+    font-family: "Cormorant Garamond";
+    font-size: 1.3rem;
+    margin: 10px;
+    flex: 1;
+    padding: 2px;
+}
+
+.arbol-problemas {
+    width: 95%;
+    max-width: 1400px;
+    margin: 60px auto;
+    position: relative;
+}
+
+.descripcion-problemas {
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+    position: relative;
+}
+
+.tarjeta-problema {
+    width: 75%;
+    min-height: 190px;
+    display: flex;
+    background: rgba(20, 20, 30, 0.92);
+    border: 2px solid var(--button-color-gold);
+    border-radius: 15px;
+    overflow: hidden;
+    color: #F5F5F5;
+    box-sizing: border-box;
+}
+
+/* INFORMACIÓN */
+.info-problema {
+    padding: 14px;
+}
+
+.problema {
+    margin: 0 0 10px;
+    color: #B8B8C0;
+    font-style: italic;
+    font-size: 13px;
+}
+
+
+.descripcion {
+    margin: 0;
+    font-size: 13px;
+    line-height: 1.5;
+}
+
+.union-de-problemas {
+    width: 2px;
+    height: 55px;
+    background: #D4AF37;
+    margin: 0 auto;
+    position: relative;
+}
+
+.consecuencias {
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+    position: relative;
+}
+
+/* Línea horizontal que conecta
+    a los cuatro hijos */
+
+.linea {
+    position: absolute;
+    height: 2px;
+    background: #D4AF37;
+    left: 12.5%;
+    right: 12.5%;
+    top: 0;
+}
+
+/* =========================
+    CADA HIJO
+========================= */
+
+.Tabla-problema {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* Línea vertical desde
+    la línea horizontal
+    hasta la tarjeta */
+
+.linea-problema {
+    width: 2px;
+    height: 35px;
+    background: var(--button-morado);
+    position: relative;
+    z-index: 2;
+}
+
+/* =========================
+    TARJETAS
+========================= */
+
+.tarjeta-personaje {
+    width: 100%;
+    min-height: 190px;
+    display: flex;
+    background: rgba(20, 20, 30, 0.92);
+    border: 2px solid var(--fondo-morado-trans);
+    border-radius: 15px;
+    overflow: hidden;
+    color: #F5F5F5;
+    box-sizing: border-box;
+}
+
+.info-personaje {
+    padding: 14px;
+}
+
+/*BOTON PARA LA MUSICA */
+
+.boton-musica {
+    padding-top: 50px;
+}
+
+
+#boton-musica {
+    display: block;
+    width: fit-content;
+    margin: 1rem 0 1rem auto;
+    padding: 10px 10px;
+    background-color: goldenrod;
+    color: white;
+    text-decoration: none;
+    font-size: 18px;
+    font-weight: bold;
+    border-radius: 10px;
+    border: 0;
+    cursor: pointer;
+     /* Efecto 3D */
+    box-shadow: 0 6px 0 rgb(141, 108, 25);
+    transition: 0.1s;
+}
+
+/* Al pasar el ratón */
+     #boton-musica:hover {
+     background: var(--button-color-dark);
+     box-shadow: 0 8px 0 var(--button-morado);
+     transform: translateY(-2px);
+     }
+
+     /* Al hacer clic */
+     #boton-musica:active {
+     transform: translateY(5px);
+     box-shadow: 0 1px 0 #217dbb;
+     }
+
+
+
+/* Ajustes del menú en móviles y tablets */
+    @media (min-width: 480px) and (max-width: 768px) {
+
+        /* 1. Ajuste del contenedor de la navegación */
+
+
+        /* 2. Ajuste del logo y texto */
+        .bloque-logo {
+        flex-direction: column; /* Coloca imagen y texto uno debajo del otro si no caben */
+        justify-content: center;
+        margin-bottom: 10px;
+        white-space: normal; /* Permite que el texto del título haga salto de línea */
+        text-align: center;
+        }
+
+        .logo-img {
+        width: 120px; /* Reducimos el ancho en móvil */
+        height: 60px;  /* Reducimos la altura en móvil */
+        }
+
+        /* 3. Ajuste de los enlaces del menú */
+
+
+
+
+
+
+        /* 4. Manejo del menú desplegable en pantallas táctiles */
+
+
+        /* Si deseas que los submenús se vean claros al tocarlos en móviles */
+
+    }
+
+@media (max-width: 1100px) {
+        .arbol-problemas {
+            width: 92%;
+        }
+
+        .consecuencias {
+            grid-template-columns: repeat(2, 1fr);
+            gap: 35px 25px;
+        }
+
+        /* La línea horizontal no representa bien dos filas de tarjetas */
+        .consecuencias > .linea {
+            display: none;
+        }
+
+        .tarjeta-personaje {
+            width: 100%;
+        }
+}
+
+@media (max-width: 768px) {
+        .arbol-problemas {
+            width: 94%;
+            margin: 40px auto;
+        }
+
+        .descripcion-problemas {
+            flex-direction: column;
+            gap: 20px;
+        }
+
+        .union-de-problemas {
+            height: 40px;
+        }
+
+        .consecuencias {
+            grid-template-columns: 1fr;
+            gap: 30px;
+        }
+
+        .linea-problema {
+            height: 25px;
+        }
+
+        .tarjeta-personaje {
+            min-height: 160px;
+        }
+
+        .info-personaje {
+            padding: 12px;
+        }
+
+        .info-personaje h3 {
+            font-size: 17px;
+        }
+
+        .descripcion {
+            font-size: 12px;
+            line-height: 1.4;
+        }
+
+}

@@ -1,0 +1,301 @@
+@font-face {
+    font-family: "Old London";
+    src: url("./OldLondon.ttf") format("truetype");
+    font-style: normal;
+    font-weight: 500;
+}
+
+.navbar {
+    display: flex;
+    flex-wrap: nowrap;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 20px;
+    border-radius: 5px;
+    background-color: rgba(16, 1, 31, 0.338);
+}
+
+            
+            .nav-links {
+            list-style: none;
+            display: flex;
+            align-items: center;
+            margin: 0;
+            padding: 0;
+            }
+
+        .nav-item {
+            position: relative; 
+        }
+
+        .nav-link {
+            font-family: "Old londona";
+            display: block;
+            padding: 15px 20px;
+            color: rgba(255, 255, 255, 0.952);
+            text-decoration: none;
+            transition: background-color 0.3s;
+            font-size: 1.5rem;
+            line-height: 1.5;
+            }
+
+
+        .dropdown-item-batsuahyi {
+            font-family: "Old londona";
+            display: block;
+            padding: 10px 20px;
+            color: black;
+            text-decoration: none;
+            font-size: 1.2rem;
+            transition: background-color 0.2s, color 0.2s;
+        }
+
+
+        .dropdown-item-varenhart {
+            font-family: "Old londona";
+            display: block;
+            padding: 15px 20px;
+            color: #000000;
+            text-decoration: none;
+            font-size: 1.2rem;
+            transition: background-color 0.3s;
+            }
+
+        .dropdown-item-imarael {
+            font-family: "Old londona";
+            display: block;
+            padding: 15px 20px;
+            color: #000000;
+            text-decoration: none;
+            font-size: 1.2rem;
+            transition: background-color 0.3s;
+            }
+
+        .dropdown-item-lumenor {
+            font-family: "Old londona";
+            display: block;
+            padding: 15px 20px;
+            color: #000000;
+            text-decoration: none;
+            font-size: 1.2rem;
+            transition: background-color 0.3s;
+            }
+
+
+        .dropdown-item-aurandale {
+            font-family: "Old londona";
+            display: block;
+            padding: 15px 20px;
+            color: #000000;
+            text-decoration: none;
+            font-size: 1.2rem;
+            transition: background-color 0.3s;
+            }
+
+        .dropdown-item-canon {
+            font-family: "Old londona";
+                display: block;
+                padding: 15px 20px;
+                color: #000000;
+                text-decoration: none;
+                font-size: 1.2rem;
+                transition: background-color 0.3s;
+            }
+
+        .navbar:hover {
+            color: #007bff;
+        }
+
+        .dropdown-item-batsuahyi:hover {
+            background-color: #3700b3;
+            color: white;
+            font-size: 1.6rem;;
+}
+
+        .dropdown-item-varenhart:hover {
+                background-color: #FFD700;
+                color: rgb(117, 85, 2);
+                font-size: 1.6rem;
+            }
+
+            .dropdown-item-imarael:hover {
+                font-size: 1.6rem;
+                background-color: #4e7ee6;
+                color: #74caf1;
+            }
+            
+
+        .dropdown-item-lumenor:hover {
+            font-size: 1.6rem;
+            background-color: #50C878;
+            color:  #17552c;
+            }
+
+
+        .dropdown-item-aurandale:hover {
+            background-color: #e6594c;
+                color: #770e02;
+                font-size: 1.6rem;
+            }
+
+        .dropdown-item-canon:hover {
+            background-color: rgb(143, 4, 4);
+            color: #e6594c;
+            font-size: 1.6rem;
+            }
+
+            
+        .dropdown-menu {
+            display: none;
+            position: absolute;
+            top: 100%;
+            left: 0;
+            background-color: #ffffff;
+            min-width: 200px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+            border-radius: 0 0 4px 4px;
+            z-index: 10;
+            }
+
+            .nav-item:hover .dropdown-menu {
+            display: block;
+            }
+
+            
+        .dropdown-group-title {
+            font-size: 0.75rem;
+            text-transform: uppercase;
+            font-weight: bold;
+            color: #777;
+            background-color: #f4f4f4;
+            padding: 8px 15px;
+            letter-spacing: 0.5px;
+            }
+
+            
+        .dropdown-item {
+            font-family: "Old londona";
+            display: block;
+            padding: 10px 15px;
+            color: #333;
+            text-decoration: none;
+            font-size: 1.2rem;
+            transition: background-color 0.2s, color 0.2s;
+            
+            }
+
+            .dropdown-item-parte1 {
+                font-family: "Old londona";
+            display: block;
+            padding: 10px 15px;
+            color: #333;
+            text-decoration: none;
+            font-size: 1.2rem;
+            transition: background-color 0.2s, color 0.2s;
+            
+            }
+
+            .dropdown-item-parte2 {
+                font-family: "Old londona";
+            display: block;
+            padding: 10px 15px;
+            color: #333;
+            text-decoration: none;
+            font-size: 1.2rem;
+            transition: background-color 0.2s, color 0.2s;
+            
+            }
+
+            .dropdown-item-parte3 {
+                font-family: "Old londona";
+            display: block;
+            padding: 10px 15px;
+            color: #333;
+            text-decoration: none;
+            font-size: 1.2rem;
+            transition: background-color 0.2s, color 0.2s;
+            
+            }
+
+            
+
+        .dropdown-item:hover {
+            background-color: #007bff;
+            color: #fff;
+            text-decoration: none;
+            font-size: 1.6rem;
+            }
+
+            .dropdown-item-parte1:hover {
+            background-color: #3700b3;
+            color: white;
+            text-decoration: none;
+            font-size: 1.6rem;
+            }
+
+            .dropdown-item-parte2:hover {
+            background-color: #3700b3;
+            color: white;
+            text-decoration: none;
+            font-size: 20px;
+            }
+
+            .dropdown-item-parte3:hover {
+            background-color: #3700b3;
+            color: white;
+            text-decoration: none;
+            font-size: 1.6rem;
+                }
+
+.dropdown-contact {
+    font-family: "Old londona";
+    display: block;
+    padding: 10px 15px;
+    color: #333;
+    text-decoration: none;
+    font-size: 1.2rem;
+    transition: background-color 0.2s, color 0.2s;
+}
+
+.dropdown-contact:hover {
+    background-color: #007bff;
+    color: #fff;
+    text-decoration: none;
+    font-size: 1.6rem;
+}
+
+@media (min-width: 480px) and (max-width: 768px) {
+    .navbar {
+            flex-direction: column;
+            align-items: center;
+            padding: 10px;
+    }
+
+    .nav-links {
+            flex-direction: row;
+            width: 100%;
+            padding: 0;
+    }
+
+    .nav-item {
+            width: 100%;
+            text-align: center;
+    }
+
+    .nav-link {
+            padding: 10px;
+            width: 100%;
+    }
+
+    .dropdown-menu {
+            position: sticky;
+            width: 100%;
+            box-shadow: none;
+            border-radius: 0;
+    }
+
+    .nav-item:focus-within .dropdown-menu,
+    .nav-item:active .dropdown-menu {
+            display: block;
+    }
+}

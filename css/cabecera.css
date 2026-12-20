@@ -1,0 +1,166 @@
+/* Cabecera "El Híbrido": Cielo (izquierda) + Inframundo (derecha) */
+.cabecera {
+    position: relative;
+    z-index: 20;
+    text-align: center;
+    padding: 28px 16px 0;
+    background:
+        radial-gradient(ellipse at 0% 0%, rgba(137, 231, 243, 0.28), transparent 55%),
+        radial-gradient(ellipse at 100% 0%, rgba(243, 37, 75, 0.30), transparent 55%),
+        rgb(16, 1, 31);
+}
+
+.cab-escudo {
+    width: 120px;
+    height: 120px;
+    object-fit: contain;
+    filter: drop-shadow(-8px 0 14px rgba(137, 231, 243, 0.7))
+            drop-shadow(8px 0 14px rgba(243, 37, 75, 0.7));
+    animation: latido 4s ease-in-out infinite;
+}
+
+@keyframes latido {
+    50% { transform: scale(1.06); }
+}
+
+.cab-antetitulo {
+    margin: 10px 0 0;
+    color: gold;
+    font-family: "Cinzel", serif;
+    font-size: 0.85rem;
+    letter-spacing: 0.35em;
+    text-transform: uppercase;
+}
+
+.cabecera .cab-titulo {
+    margin: 0;
+    font-size: clamp(2.4rem, 7vw, 4.8rem);
+    line-height: 1.25;
+}
+
+.cab-titulo a {
+    text-decoration: none;
+    background: linear-gradient(90deg, #89e7f3, #ffffff 40%, gold 52%, #f3254b);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+}
+
+.cab-lema {
+    margin: 0 0 18px;
+    color: #cbd5e1;
+    font-family: "Cormorant Garamond", serif;
+    font-style: italic;
+    font-size: 1.2rem;
+}
+
+/* Línea divisoria con un rombo dorado */
+.cab-divisor {
+    position: relative;
+    height: 2px;
+    max-width: 900px;
+    margin: 0 auto;
+    background: linear-gradient(90deg, transparent, #89e7f3, gold, #f3254b, transparent);
+}
+
+.cab-divisor::after {
+    content: "";
+    position: absolute;
+    top: -5px;
+    left: calc(50% - 6px);
+    width: 12px;
+    height: 12px;
+    background: gold;
+    transform: rotate(45deg);
+}
+
+.cabecera .navbar {
+    justify-content: center;
+    background: transparent;
+}
+
+.cabecera .nav-links {
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.cabecera .dropdown-menu {
+    text-align: left;
+}
+
+/* Para que el menú también se abra al tocar o con el teclado */
+.cabecera .nav-item:focus-within .dropdown-menu {
+    display: block;
+}
+
+
+
+/**/
+
+     .portada { position: relative; height: 80vh; min-height: 420px; overflow: hidden;
+          display: flex; align-items: center; justify-content: center; text-align: center;
+          background: radial-gradient(ellipse at 15% 40%, #1d4a6b, transparent 60%),
+                      radial-gradient(ellipse at 85% 40%, #5a0720, transparent 60%), #10011f; }
+     .portada svg { position: absolute; inset: 0; width: 100%; height: 100%; }
+     .portada-texto { position: relative; padding: 20px; text-shadow: 0 0 12px #000, 0 4px 20px #000; }
+     .portada-texto p { margin: 0; color: #fff; }
+     .portada .portada-marca { font-family: "Cinzel", serif; font-size: clamp(1.2rem, 3vw, 2.2rem); letter-spacing: .3em; text-transform: uppercase; }
+     .portada .portada-titulo { font-family: "Old London", serif; font-size: clamp(3rem, 9vw, 7.5rem); line-height: 1.15; color: gold; }
+     .portada .portada-lema { font-family: "Cormorant Garamond", serif; font-style: italic; font-size: clamp(1.2rem, 2.5vw, 1.8rem); }
+
+/* ===== Temporadas: un diseño para cada una ===== */
+.temporada { max-width: 1000px; margin: 90px auto; padding: 0 24px; color: #e2e8f0;
+    font-family: "Cormorant Garamond", serif; font-size: 1.3rem; line-height: 1.7; }
+.temporada h2 { max-width: none; margin: 0 0 16px; text-align: left; font-family: "Cinzel", serif; font-style: normal; color: #fff; }
+.temp-numero { font-family: "Cinzel", serif; font-size: clamp(6rem, 16vw, 13rem); line-height: 1; text-align: center;
+    -webkit-background-clip: text; background-clip: text; color: transparent; }
+.temp-claves { list-style: none; display: flex; flex-wrap: wrap; gap: 10px; padding: 0; }
+.temp-claves li { padding: 2px 16px; border: 1px solid gold; border-radius: 20px; color: gold; font-size: 1.05rem; }
+
+.t1, .t2 { display: grid; gap: 40px; align-items: center; }
+.t1 { grid-template-columns: 1fr 2.4fr; }
+.t2 { grid-template-columns: 2.4fr 1fr; }
+.t1 .temp-numero { background-image: linear-gradient(#fff, #89e7f3); }
+.t2 .temp-numero { background-image: linear-gradient(#f3254b, #4a0012); }
+.capitular::first-letter { float: left; margin: 6px 10px 0 0; font-family: "Old London", serif; font-size: 4.2rem; line-height: .9; color: #89e7f3; }
+.t2 h2, .t2 p { text-align: right; }
+.t2 blockquote { margin: 0; padding-right: 20px; border-right: 4px solid #f3254b; text-align: right; font-size: 1.7rem; font-style: italic; color: #ff8fa0; }
+
+.t3 { text-align: center; }
+.t3 .temp-numero { background-image: linear-gradient(gold, #6b4e00); }
+.t3 h2 { text-align: center; }
+.t3 .columnas { columns: 2 300px; column-gap: 48px; column-rule: 1px solid rgba(255, 215, 0, .4); text-align: justify; }
+.t3 .temp-claves { justify-content: center; }
+
+.final h2 { text-align: center; }
+.aviso { text-align: center; color: #a970ff; letter-spacing: .3em; text-transform: uppercase; font-size: 1rem; }
+.linea { position: relative; list-style: none; margin: 40px 0 0; padding: 0; color: #e2e8f0; font: inherit; }
+.linea::before { content: ""; position: absolute; top: 0; bottom: 0; left: 9px; width: 2px; background: linear-gradient(#89e7f3, #a970ff, #f3254b); }
+.linea li { position: relative; padding: 0 0 26px 48px; }
+.linea li::before { content: ""; position: absolute; left: 2px; top: 8px; width: 16px; height: 16px; background: #a970ff; transform: rotate(45deg); }
+.linea h4 { margin: 0; font-family: "Cinzel", serif; color: #c9a8ff; }
+.linea p { margin: 0; }
+
+@media (max-width: 700px) {
+    .t1, .t2 { grid-template-columns: 1fr; }
+    .t2 .temp-numero { order: -1; }
+    .t2 h2, .t2 p, .t2 blockquote { text-align: left; }
+}
+
+
+/* ===== Legacy of The World ===== */
+/* ===== Legacy of The World ===== */
+.legado { max-width: 1000px; margin: 90px auto; padding: 0 24px; text-align: center;
+    color: #e2e8f0; font-family: "Cormorant Garamond", serif; font-size: 1.3rem; line-height: 1.7; }
+.legado h2 { max-width: none; font-family: "Old London", serif; font-style: normal; font-size: clamp(2.6rem, 7vw, 4.5rem); color: gold; }
+.legado-marca { margin: 0; font-family: "Cinzel", serif; letter-spacing: .35em; text-transform: uppercase; font-size: 1rem; }
+.legado > p { max-width: 760px; margin-left: auto; margin-right: auto; }
+.legado-giro { font-size: 1.7rem; font-style: italic; color: gold; }
+.legado-partes { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 40px; margin-top: 56px; text-align: left; }
+.legado-partes article { display: flex; flex-direction: column; border-top: 4px solid #89e7f3; padding-top: 16px; }
+.legado-partes .parte-amanecer { border-color: #f3254b; }
+.legado-partes h3 { margin: 0 0 14px; text-align: left; font-family: "Cinzel", serif; font-style: normal; color: #fff; }
+.legado-partes h3 span { display: block; font-size: 1rem; letter-spacing: .3em; color: #89e7f3; }
+.legado-partes .parte-amanecer h3 span { color: #ff6b81; }
+.legado-partes a { margin-top: auto; color: gold; text-decoration: none; }
+.legado-partes a:hover { text-decoration: underline; }

@@ -1,0 +1,400 @@
+* {
+    box-sizing: border-box;
+}
+
+html,
+body {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: rgb(16, 1, 31);
+    background-image: none;
+}
+
+/* colores que no he usado (ALGUNOS)*/
+:root{
+            --color-menu: #2ED5FF;
+            --color-menu-Transparente: #2ed5ff83;
+            --color-historia: #40FF00;
+            --button-color-light: #f5f0ff; 
+            --button-color-main: #6200ea;  
+            --button-color-dark: #3700b3;  
+            --button-morado: #03009e;
+            --fondo-morado-trans: #3600b3bd;
+            --color-gold: gold;
+            --button-color-carmesi: #f3254b;
+            --button-carmesi-dark: #c90536;
+            --button-black: #020202; 
+            --button-celeste: #89e7f3;
+            --button-celeste-dark: #4d9fe2;
+            --button-bosque: #5bd35f;
+            --fondo-rojo-Transparente: #c90505a9;
+            --button-bosque-nav: #0B3D2E;
+            --button-radius-bos:#50c878;
+            --color-gold-dark: goldenrod;
+            --color-gold-trans: rgba(255, 217, 0, 0.986);
+            --fondo-nav: rgba(253, 236, 5, 0.589);
+            }
+
+
+        @font-face {
+            font-family: "Cinzel";
+            src: url("./Cinzel-SemiBold.ttf") format("truetype");
+            font-weight: 400;
+            font-style: normal;
+        }
+
+        @font-face {
+            font-family: "Cormorant Garamond";
+            src: url("./CormorantGaramond-SemiBoldItalic.ttf") format("truetype");
+            font-weight: 400;
+            font-style: normal;
+        }
+
+    @font-face {
+        font-family: "Bodoni Moda";
+        src: url("./BodoniModa_9pt-SemiBoldItalic.ttf") format("truetype");
+        font-style: normal;
+        font-weight: 300;
+        
+    }
+
+    @font-face {
+        font-family: "Playfair Display";
+        src: url("./PlayfairDisplay-MediumItalic.ttf") format("truetype");
+        font-style: italic;
+        font-weight: 500;
+    }
+
+    @font-face {
+        font-family: "Cloister";
+        src: url("./CloisterBlack.ttf") format("truetype");
+        font-style: normal;
+        font-weight: 500;
+    }
+
+    @font-face {
+        font-family: "Old London";
+        src: url("./OldLondon.ttf") format("truetype");
+        font-style: normal;
+        font-weight: 700;
+    }
+
+    @font-face {
+        font-family: "Old Londona";
+        src: url("./Olondona.otf") format("truetype");
+        font-style: normal;
+        font-weight: 700;
+    }
+
+    .main-header {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 0.5rem;
+    padding: 1rem 2rem;
+    width: 100%;
+    box-sizing: border-box;
+    border-radius: 5px;
+
+    }
+
+    .bloque-logo {
+        display: flex;
+        align-items: center;
+        white-space: nowrap;
+    }
+
+
+    .logo-img {
+        width: 200px;       
+        height: 90px;      
+        object-fit: contain;
+        display: inline-block;
+        animation: moverDerechaInfinita 3s linear infinite;
+    }
+
+    h1 {    
+            font-family: "Old London", serif;
+            font-weight: 500;
+            text-align: center;
+            font-size: 4rem;
+            color: var(--color-gold);
+        }   
+
+
+    h2  { 
+            font-family: "Old London", serif;
+            font-weight: 500;
+            text-align: center;
+            margin: auto;
+            max-height:700px;
+            max-width: 700px;
+            font-size: 2.5rem;
+            background-color: rgb(214, 212, 212);
+        }
+        
+    h3  { 
+
+            font-family: "Cinzel", serif;
+            font-weight: 500;
+            text-align: center;
+            max-height: 700px;
+            max-width: 1500px;
+            font-size: 1.2rem;
+            font-style: oblique;
+        }
+
+
+
+            /* MENU */
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+            
+
+
+
+
+
+
+
+
+            /* Menú Desplegable */
+
+
+
+
+
+
+
+            
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.contenedores-parrafos {
+    max-width: 1200px;
+    margin: 50px auto 0; 
+    padding: 20px 30px;
+    border-radius: 10px;
+    background-color: rgba(214, 212, 212, 0.884);
+}
+
+
+.parrafos {
+    font-family: "Cormorant Garamond";
+    font-size: 1.3rem;
+    margin: 10px;
+    flex: 1;
+    padding: 2px;
+}
+
+
+.tabla-clanes {
+    width: 95%;
+    max-width: 1400px;
+    margin: 60px auto;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+
+.tarjeta-principal {
+    width: 60%;
+    min-height: 120px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background: rgb(20, 20, 30);
+    border: 2px solid var(--color-gold-dark);
+    border-radius: 15px;
+    padding: 20px;
+    color: #F5F5F5;
+    box-sizing: border-box;
+    text-align: center;
+    position: relative;
+    z-index: 2;
+}
+
+
+.conexiones {
+    position: relative;
+    width: 100%;
+    height: 40px; 
+}
+
+.conexiones::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 50%;
+    width: 2px;
+    height: 20px;
+    background: var(--color-gold);
+    transform: translateX(-50%);
+}
+
+
+.conexiones::after {
+    content: '';
+    position: absolute;
+    top: 20px;
+    left: 12.5%; 
+    right: 12.5%;
+    height: 2px;
+    background: var(--color-gold);
+}
+
+.clanes-grid {
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    position: relative;
+}
+
+
+.tarjeta-clan {
+    width: 100%;
+    min-height: 190px;
+    display: flex;
+    flex-direction: column;
+    background: rgba(20, 20, 30, 0.92);
+    border: 2px solid var(--fondo-morado-trans);
+    border-radius: 15px;
+    padding: 20px;
+    color: #F5F5F5;
+    box-sizing: border-box;
+    position: relative;
+}
+
+
+.tarjeta-clan::before {
+    content: '';
+    position: absolute;
+    top: -20px;
+    left: 50%;
+    width: 2px;
+    height: 20px;
+    background: var(--color-gold);
+    transform: translateX(-50%);
+}
+
+
+.texto-clan {
+    display: block; 
+    margin: 0 0 10px 0;
+    font-size: 0.9rem;
+    line-height: 1.5;
+    color: #D1D1D1;
+}
+
+.tarjeta-clan h3 {
+    margin-top: 0;
+    font-size: 1.1rem;
+    color: #FFF;
+    border-bottom: 1px solid rgba(212, 175, 55, 0.3);
+    padding-bottom: 8px;
+    margin-bottom: 12px;
+}
+
+/* No se que cojones poner xd*/
+
+ul.lista {
+list-style: none;
+}
+
+
+/* OJO, solamente colores al Li que pondre al siguiente (me dio hueva chat)*/
+
+/* GOLD para VARENHART*/
+
+.gold {
+    color: var(--color-gold-dark);
+}
+
+/* GREEN para LUMENOR*/
+
+.green {
+    color: var(--button-bosque);
+}
+
+/* BLUE para IMARAEL*/
+
+.blue {
+    color: blue;
+}
+
+/* ORANGE para AURANDALE*/
+
+.orange {
+    color: orangered;
+}
+
+
+    @media (min-width: 480px) and (max-width: 768px) {
+
+
+
+
+        
+        .bloque-logo {
+        flex-direction: column; 
+        justify-content: center;
+        margin-bottom: 10px;
+        white-space: normal; 
+        text-align: center;
+        }
+
+        .logo-img {
+        width: 120px; 
+        height: 60px;  
+        }
+
+    }
